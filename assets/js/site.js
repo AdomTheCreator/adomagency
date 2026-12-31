@@ -14,7 +14,7 @@ const ensureServicesQrLinks=()=>{
     if(qs('a[href*="dynamic-qr"]',box))return;
     const link=document.createElement('a');
     link.href='/dynamic-qr/';
-    link.innerHTML='<strong>Dynamic QR</strong><span>QR dinamici con dashboard cliente e analytics.</span>';
+    link.innerHTML='<strong>Dynamic QR</strong><span>QR aggiornabili, gestiti da noi.</span>';
     box.appendChild(link);
   });
   const accordion=qs('.service-accordion');
@@ -23,7 +23,7 @@ const ensureServicesQrLinks=()=>{
     line.className='service-line reveal in-view';
     line.dataset.preview='/assets/img/site/dynamic-qr.webp';
     line.href='/dynamic-qr/';
-    line.innerHTML='<span>05</span><h3>Dynamic QR</h3><p>QR dinamici, dashboard clienti e analytics.</p><i>↗</i>';
+    line.innerHTML='<span>05</span><h3>Dynamic QR</h3><p>QR aggiornabili, gestiti da noi.</p><i>↗</i>';
     const flyout=qs('.service-flyout',accordion);
     accordion.insertBefore(line,flyout||null);
     line.addEventListener('mouseenter',()=>{const fly=qs('.service-flyout'),img=qs('#servicePreview');if(!fly||!img)return;img.src=line.dataset.preview;fly.classList.add('visible')});

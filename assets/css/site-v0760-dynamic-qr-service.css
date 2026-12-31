@@ -10,4 +10,5 @@
 @media(max-width:900px){.qr-services-pricebar__inner{grid-template-columns:1fr 1fr}.qr-services-pricebar__lead{grid-column:1/-1}.qr-product-visual{position:relative;top:auto;min-height:520px}.qr-product-visual__code{width:min(72%,330px)}}
 @media(max-width:760px){.project-cta--secondary{display:none!important}.qr-service-cta-row{display:grid;grid-template-columns:1fr}.qr-service-cta{width:100%}.qr-services-pricebar__inner{grid-template-columns:1fr}.qr-services-pricebar__lead{grid-column:auto}.qr-services-pricebar__lead,.qr-services-pricebar__plan{min-height:150px}.qr-product-visual{min-height:440px;margin-top:40px}.qr-product-visual__code{width:min(78%,280px)}.qr-product-visual__bottom{grid-template-columns:1fr}.qr-product-visual__bottom span{text-align:left}}
 
-/* v0.7.61 — compact client portal access */
+
+.faq-list details p a{text-decoration:underline;text-underline-offset:3px}
