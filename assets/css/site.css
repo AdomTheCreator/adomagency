@@ -24,3 +24,9 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
 .toast:empty{opacity:0}
+
+/* Method and process share the lime band, so the rows need dark lines and text. */
+.method-band .process-list{border-color:var(--ink);margin-top:clamp(48px,6vw,96px)}
+.method-band .process-row{grid-template-columns:70px 1fr 1fr;border-color:rgba(17,17,15,.3)}
+.method-band .process-row p{color:var(--ink)}
+@media(max-width:760px){.method-band .process-row p{grid-column:2}}
