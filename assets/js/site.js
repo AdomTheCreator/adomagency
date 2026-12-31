@@ -17,19 +17,6 @@ const ensureServicesQrLinks=()=>{
     link.innerHTML='<strong>Dynamic QR</strong><span>QR aggiornabili, gestiti da noi.</span>';
     box.appendChild(link);
   });
-  const accordion=qs('.service-accordion');
-  if(accordion&&!qs('a[href*="dynamic-qr"]',accordion)){
-    const line=document.createElement('a');
-    line.className='service-line reveal in-view';
-    line.dataset.preview='/assets/img/site/dynamic-qr.webp';
-    line.href='/dynamic-qr/';
-    line.innerHTML='<span>05</span><h3>Dynamic QR</h3><p>QR aggiornabili, gestiti da noi.</p><i>↗</i>';
-    const flyout=qs('.service-flyout',accordion);
-    accordion.insertBefore(line,flyout||null);
-    line.addEventListener('mouseenter',()=>{const fly=qs('.service-flyout'),img=qs('#servicePreview');if(!fly||!img)return;img.src=line.dataset.preview;fly.classList.add('visible')});
-    line.addEventListener('mousemove',e=>{const fly=qs('.service-flyout');if(fly){fly.style.left=`${Math.min(e.clientX+30,innerWidth-350)}px`;fly.style.top=`${Math.min(e.clientY-110,innerHeight-250)}px`}});
-    line.addEventListener('mouseleave',()=>qs('.service-flyout')?.classList.remove('visible'));
-  }
 };
 ensureServicesQrLinks();
 menuLinks.forEach(link=>{
