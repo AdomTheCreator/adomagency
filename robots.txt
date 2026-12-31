@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /legal/
+Disallow: /projects/pizza-da-andrea-demo/
+Disallow: /projects/lecri-demo/
+Disallow: /projects/faca-demo/
+Disallow: /projects/villa-da-rio-demo/
+Disallow: /projects/calde-nanne-di-milly-demo/
+Disallow: /projects/barchessa-da-rio-demo/
+
+# Client development demos
+Disallow: /client-demos/

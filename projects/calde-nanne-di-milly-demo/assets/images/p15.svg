@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="t d">
+    <title id="t">Tappetino Viaggio</title><desc id="d">Immagine del prodotto Tappetino Viaggio</desc>
+    <rect width="1200" height="900" fill="#f0dfc6"/>
+    <circle cx="990" cy="120" r="180" fill="#f6eee2" opacity=".35"/>
+    <circle cx="150" cy="760" r="210" fill="#f6eee2" opacity=".22"/>
+    <path d="M0 745 Q300 690 600 740 T1200 720 V900 H0Z" fill="#f6eee2" opacity=".65"/>
+    
+        <rect x="335" y="410" width="570" height="300" rx="55" fill="#b9956e" stroke="#806653" stroke-opacity=".2" stroke-width="4"/>
+        <path d="M365 470 Q620 400 875 470 M365 560 Q620 490 875 560 M365 650 Q620 580 875 650" stroke="#f6eee2" stroke-width="18" opacity=".55" fill="none"/>
+        
+    
+        <ellipse cx="620" cy="440" rx="108" ry="91" fill="#806653"/>
+        <ellipse cx="535" cy="380" rx="42" ry="65" transform="rotate(-25 535 380)" fill="#806653"/>
+        <ellipse cx="705" cy="380" rx="42" ry="65" transform="rotate(25 705 380)" fill="#806653"/>
+        <ellipse cx="584" cy="435" rx="10" ry="13" fill="#f6eee2"/><ellipse cx="658" cy="435" rx="10" ry="13" fill="#f6eee2"/>
+        <ellipse cx="621" cy="467" rx="12" ry="9" fill="#f6eee2"/>
+        
+    <text x="70" y="90" font-family="Georgia, serif" font-size="28" fill="#806653" opacity=".65">Calde Nanne di Milly</text>
+    <text x="70" y="130" font-family="Arial, sans-serif" font-size="18" fill="#806653" opacity=".5">comfort tessile artigianale</text>
+    </svg>

@@ -1,0 +1,45 @@
+
+/* Adom Agency v0.7.69 — stable floating header + cache-safe release */
+:root{--header-stable-height:76px;--header-stable-max:1540px}
+.site-header,
+body.home-page .site-header,
+body.work-view .site-header{
+  height:auto!important;
+  inset:0 0 auto!important;
+}
+.site-header__shell,
+.site-header.scrolled .site-header__shell,
+body.home-page .site-header__shell,
+body.home-page .site-header.scrolled .site-header__shell,
+body.work-view .site-header__shell,
+body.work-view .site-header.scrolled .site-header__shell{
+  width:min(calc(100% - 32px),var(--header-stable-max))!important;
+  height:var(--header-stable-height)!important;
+  margin:10px auto 0!important;
+  border:1px solid rgba(240,238,231,.18)!important;
+  border-radius:999px!important;
+  background:linear-gradient(135deg,rgba(31,32,31,.70),rgba(17,17,15,.50))!important;
+  -webkit-backdrop-filter:blur(24px) saturate(170%)!important;
+  backdrop-filter:blur(24px) saturate(170%)!important;
+  box-shadow:0 18px 52px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.15),inset 0 -1px 0 rgba(255,255,255,.04)!important;
+  transition:background .22s ease,border-color .22s ease,box-shadow .22s ease!important;
+}
+.site-header__shell:before,
+.site-header.scrolled .site-header__shell:before{opacity:1!important}
+.site-header__inner,
+.site-header.scrolled .site-header__inner{
+  padding-inline:30px!important;
+}
+@media(max-width:760px){
+  .site-header__shell,
+  .site-header.scrolled .site-header__shell,
+  body.home-page .site-header__shell,
+  body.home-page .site-header.scrolled .site-header__shell,
+  body.work-view .site-header__shell,
+  body.work-view .site-header.scrolled .site-header__shell{
+    width:calc(100% - 18px)!important;
+    height:66px!important;
+    margin-top:8px!important;
+  }
+  .site-header__inner,.site-header.scrolled .site-header__inner{padding-inline:16px!important}
+}

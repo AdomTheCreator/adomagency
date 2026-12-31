@@ -1,0 +1,407 @@
+/* Adom Agency v0.7.4 Alpha — agency page mobile rebuild
+   Desktop and tablet layouts above 760px are intentionally unchanged. */
+
+@media (max-width:760px){
+  body.about-page{
+    overflow-x:clip;
+  }
+
+  body.about-page .toast:empty{display:none!important}
+
+  body.about-page .container{
+    width:calc(100vw - 30px)!important;
+    max-width:calc(100vw - 30px)!important;
+    margin-inline:auto!important;
+  }
+
+  body.about-page main,
+  body.about-page main > section,
+  body.about-page .about-collage__grid,
+  body.about-page .about-copy,
+  body.about-page .values-head,
+  body.about-page .values-grid,
+  body.about-page .founder-grid,
+  body.about-page .founder-copy,
+  body.about-page .numbers-grid{
+    min-width:0;
+    max-width:100%;
+  }
+
+  /* Hero */
+  body.about-page .page-hero{
+    min-height:max(650px,88svh);
+    padding:104px 0 42px;
+    overflow:hidden;
+  }
+
+  body.about-page .page-hero__meta{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:16px;
+    width:100%;
+    font-size:9px;
+    line-height:1.4;
+  }
+
+  body.about-page .page-hero__meta p{
+    max-width:335px;
+    font-size:15px;
+    line-height:1.48;
+  }
+
+  body.about-page .page-hero__title{
+    display:block;
+    width:100%;
+    min-width:0;
+  }
+
+  body.about-page .page-hero h1{
+    width:100%;
+    max-width:none;
+    margin:50px 0 0;
+    font-size:clamp(50px,16.5vw,66px)!important;
+    line-height:.88!important;
+    letter-spacing:-.065em!important;
+    word-spacing:0!important;
+    word-break:normal;
+    overflow-wrap:normal;
+    text-wrap:balance;
+  }
+
+  body.about-page .about-hero-line{
+    display:block;
+    white-space:nowrap;
+  }
+
+  body.about-page .page-hero h1 em{
+    white-space:nowrap;
+  }
+
+  body.about-page .page-shape{
+    position:relative;
+    right:auto;
+    bottom:auto;
+    width:clamp(58px,17vw,70px);
+    height:clamp(58px,17vw,70px);
+    margin:24px 0 0 auto;
+    border-width:1px;
+    font-size:clamp(24px,7vw,30px);
+  }
+
+  /* Agency introduction */
+  body.about-page .about-collage{
+    padding:68px 0 76px;
+    overflow:hidden;
+  }
+
+  body.about-page .about-collage__grid{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    grid-template-rows:auto!important;
+    gap:16px!important;
+    width:100%;
+  }
+
+  body.about-page .about-photo--one,
+  body.about-page .about-photo--two{
+    grid-column:auto!important;
+    grid-row:auto!important;
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    min-height:0;
+    margin:0;
+  }
+
+  body.about-page .about-photo--one{
+    aspect-ratio:4 / 3;
+  }
+
+  body.about-page .about-photo--two{
+    display:block!important;
+    aspect-ratio:4 / 3;
+  }
+
+  body.about-page .about-photo img{
+    width:100%;
+    max-width:100%;
+  }
+
+  body.about-page .about-copy{
+    grid-column:auto!important;
+    grid-row:auto!important;
+    display:block!important;
+    width:100%;
+    padding:30px 0 38px;
+    border-top:1px solid rgba(17,17,15,.32);
+    border-bottom:0;
+  }
+
+  body.about-page .about-copy .section-number{
+    display:block;
+    margin:0 0 28px;
+    padding:0;
+  }
+
+  body.about-page .about-copy h2{
+    width:100%;
+    max-width:none;
+    margin:0 0 24px;
+    font-size:clamp(40px,11.7vw,51px)!important;
+    line-height:.96!important;
+    letter-spacing:-.05em!important;
+    word-spacing:0!important;
+    word-break:normal;
+    overflow-wrap:normal;
+    text-wrap:balance;
+  }
+
+  body.about-page .about-copy p{
+    max-width:none;
+    margin:0;
+    font-size:17px;
+    line-height:1.5;
+  }
+
+  body.about-page .about-copy__link{
+    width:100%;
+    max-width:100%;
+    justify-content:space-between;
+    gap:18px;
+    margin-top:30px;
+    padding:14px 0;
+    font-size:10px;
+    line-height:1.35;
+  }
+
+  body.about-page .about-copy__link i{
+    flex:0 0 auto;
+  }
+
+  body.about-page .about-sticker{
+    grid-column:auto!important;
+    grid-row:auto!important;
+    width:100%;
+    min-width:0;
+    min-height:170px;
+    margin:0;
+    padding:22px 20px;
+    transform:none;
+  }
+
+  body.about-page .about-sticker strong{
+    max-width:100%;
+    font-size:clamp(42px,13vw,54px);
+    line-height:.82;
+    overflow-wrap:normal;
+  }
+
+  /* Values */
+  body.about-page .values-section{
+    padding:72px 0 76px;
+    overflow:hidden;
+  }
+
+  body.about-page .values-head{
+    display:block!important;
+    width:100%;
+    margin-bottom:42px;
+  }
+
+  body.about-page .values-head .section-number{
+    display:block;
+    margin:0 0 26px;
+  }
+
+  body.about-page .values-head h2{
+    width:100%;
+    max-width:none;
+    margin:0;
+    white-space:normal!important;
+    font-size:clamp(42px,12vw,52px)!important;
+    line-height:.95!important;
+    letter-spacing:-.05em!important;
+    word-spacing:0!important;
+    text-wrap:balance;
+  }
+
+  body.about-page .values-grid{
+    grid-template-columns:minmax(0,1fr)!important;
+    width:100%;
+  }
+
+  body.about-page .values-grid article{
+    min-height:0;
+    width:100%;
+    padding:24px 0 28px;
+    border-right:0;
+    border-bottom:1px solid rgba(240,238,231,.25);
+  }
+
+  body.about-page .values-grid article:last-child{
+    border-bottom:0;
+  }
+
+  body.about-page .values-grid h3{
+    margin:38px 0 16px;
+    font-size:clamp(42px,12vw,52px);
+    line-height:.94;
+    letter-spacing:-.05em;
+  }
+
+  body.about-page .values-grid p{
+    max-width:330px;
+    margin:0;
+    font-size:15px;
+    line-height:1.52;
+  }
+
+  /* Method */
+  body.about-page .founder-section{
+    padding:72px 0 76px;
+    overflow:hidden;
+  }
+
+  body.about-page .founder-grid,
+  body.about-page .founder-grid--text-only{
+    display:block!important;
+    width:100%;
+  }
+
+  body.about-page .founder-grid--text-only .founder-copy{
+    display:block!important;
+    width:100%;
+    max-width:none;
+    margin:0;
+  }
+
+  body.about-page .founder-grid--text-only .section-number{
+    display:block;
+    margin:0 0 28px;
+    padding:0;
+  }
+
+  body.about-page .founder-copy h2{
+    width:100%;
+    max-width:none;
+    margin:0 0 24px;
+    font-size:clamp(40px,11.7vw,51px)!important;
+    line-height:.96!important;
+    letter-spacing:-.05em!important;
+    word-spacing:0!important;
+    text-wrap:balance;
+  }
+
+  body.about-page .founder-copy > p{
+    max-width:none;
+    margin:0;
+    font-size:17px;
+    line-height:1.5;
+  }
+
+  body.about-page .founder-grid--text-only blockquote,
+  body.about-page .founder-copy blockquote{
+    max-width:none;
+    margin:42px 0 34px;
+    padding-left:18px;
+    font-size:clamp(28px,8.3vw,36px);
+    line-height:1.04;
+    overflow-wrap:break-word;
+  }
+
+  body.about-page .signature{
+    max-width:100%;
+    font-size:9px;
+    line-height:1.55;
+    letter-spacing:.1em;
+    overflow-wrap:anywhere;
+  }
+
+  /* Qualities / numbers */
+  body.about-page .numbers-section{
+    padding:0;
+    overflow:hidden;
+  }
+
+  body.about-page .numbers-grid{
+    grid-template-columns:minmax(0,1fr)!important;
+    width:100%;
+  }
+
+  body.about-page .numbers-grid article{
+    min-height:0;
+    width:100%;
+    padding:24px 0 27px;
+    border-right:0;
+    border-bottom:1px solid var(--ink);
+  }
+
+  body.about-page .numbers-grid article:last-child{
+    border-bottom:0;
+  }
+
+  body.about-page .numbers-grid strong{
+    margin:28px 0 10px;
+    font-size:clamp(30px,9.2vw,38px);
+    line-height:1;
+  }
+
+  body.about-page .numbers-grid p{
+    max-width:310px;
+    margin:0;
+    font-size:14px;
+    line-height:1.48;
+  }
+
+  /* Final CTA */
+  body.about-page .mega-cta{
+    overflow:hidden;
+  }
+
+  body.about-page .mega-cta .mega-cta__eyebrow{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:6px;
+    padding-top:18px;
+    font-size:9px;
+    line-height:1.4;
+  }
+
+  body.about-page .mega-cta .mega-cta__link{
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    justify-content:space-between!important;
+    gap:12px!important;
+    padding:48px 15px 58px!important;
+    white-space:nowrap;
+    font-size:clamp(40px,12.8vw,54px)!important;
+    line-height:.9!important;
+    letter-spacing:-.045em!important;
+  }
+
+  body.about-page .mega-cta .mega-cta__link span{
+    min-width:0;
+  }
+
+  body.about-page .mega-cta .mega-cta__link i{
+    flex:0 0 auto;
+    font-size:.48em!important;
+  }
+}
+
+@media (max-width:360px){
+  body.about-page .page-hero h1{
+    font-size:clamp(48px,16vw,56px)!important;
+  }
+
+  body.about-page .about-copy h2,
+  body.about-page .values-head h2,
+  body.about-page .founder-copy h2{
+    font-size:clamp(38px,11.5vw,43px)!important;
+  }
+
+  body.about-page .mega-cta .mega-cta__link{
+    font-size:clamp(37px,12vw,43px)!important;
+  }
+}

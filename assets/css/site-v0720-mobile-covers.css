@@ -1,0 +1,238 @@
+/* Adom Agency v0.7.20 Alpha — mobile project covers */
+@media (max-width: 760px) {
+  /* Shared mobile cover treatment */
+  body.home-page .work-panel figure img,
+  body.work-view .work-case-v055 figure img {
+    filter: none !important;
+    transform: none !important;
+    object-position: center !important;
+  }
+
+  /* HOME — selected projects become compact editorial cards */
+  body.home-page .work-stack {
+    padding: 14px !important;
+    gap: 14px !important;
+    background: var(--ink) !important;
+    border: 0 !important;
+  }
+
+  body.home-page .work-panel,
+  body.home-page .work-panel--b,
+  body.home-page .work-panel--c {
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 0 !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto auto auto !important;
+    gap: 0 !important;
+    border: 1px solid rgba(240, 238, 231, .18);
+    border-radius: 18px;
+    overflow: hidden;
+    background: #151512 !important;
+  }
+
+  body.home-page .work-panel::after {
+    display: none !important;
+  }
+
+  body.home-page .work-panel figure,
+  body.home-page .work-panel--b figure,
+  body.home-page .work-panel--c figure {
+    position: relative !important;
+    inset: auto !important;
+    z-index: 1 !important;
+    order: 1;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 793 / 496 !important;
+    margin: 0 !important;
+    overflow: hidden;
+    background: #ece8df;
+  }
+
+  body.home-page .work-panel figure img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  body.home-page .work-panel__meta {
+    position: relative;
+    z-index: 2;
+    order: 2;
+    padding: 14px 14px 10px;
+    display: grid !important;
+    grid-template-columns: 28px minmax(0, 1fr) auto !important;
+    gap: 8px !important;
+    color: var(--paper) !important;
+    font-size: 8px !important;
+    line-height: 1.35;
+    letter-spacing: .09em;
+    border-top: 1px solid rgba(240, 238, 231, .13);
+  }
+
+  body.home-page .work-panel__meta p {
+    white-space: normal;
+    overflow-wrap: normal;
+  }
+
+  body.home-page .work-panel__title,
+  body.home-page .work-panel--b .work-panel__title {
+    position: relative;
+    z-index: 2;
+    order: 3;
+    min-height: 68px;
+    padding: 0 14px 15px !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 42px !important;
+    gap: 12px !important;
+    align-items: center !important;
+  }
+
+  body.home-page .work-panel__title p,
+  body.home-page .work-panel--b .work-panel__title p {
+    max-width: 31ch !important;
+    margin: 0 !important;
+    font-size: 12px !important;
+    line-height: 1.45;
+    color: rgba(240, 238, 231, .76) !important;
+  }
+
+  body.home-page .work-panel__title::after {
+    content: "↗";
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    justify-self: end;
+    border: 1px solid rgba(240, 238, 231, .62);
+    border-radius: 50%;
+    color: var(--paper);
+    font-size: 16px;
+  }
+
+  /* WORK — archive cards use the same cover-first structure */
+  body.work-view .work-cases-v055 {
+    padding: 14px !important;
+    display: grid;
+    gap: 14px;
+    background: var(--ink);
+  }
+
+  body.work-view .work-case-v055,
+  body.work-view .work-case-v056 {
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    border: 1px solid rgba(240, 238, 231, .18);
+    border-radius: 18px;
+    overflow: hidden;
+    background: #151512;
+  }
+
+  body.work-view .work-case-v055 figure,
+  body.work-view .work-case-v056 figure {
+    position: relative !important;
+    inset: auto !important;
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 793 / 496;
+    margin: 0;
+    overflow: hidden;
+    background: #ece8df;
+  }
+
+  body.work-view .work-case-v055 figure img,
+  body.work-view .work-case-v056 figure img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  body.work-view .work-case-v055__shade,
+  body.work-view .work-case-v056 .work-case-v055__shade {
+    display: none !important;
+  }
+
+  body.work-view .work-case-v055__top,
+  body.work-view .work-case-v056 .work-case-v055__top {
+    position: relative !important;
+    inset: auto !important;
+    grid-column: 1;
+    grid-row: 2;
+    min-width: 0;
+    padding: 13px 8px 13px 14px !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-rows: auto auto !important;
+    gap: 6px 12px !important;
+    align-content: center;
+    border-top: 1px solid rgba(240, 238, 231, .13);
+    border-bottom: 0 !important;
+    color: var(--paper);
+    background: #151512;
+    font-size: 8px !important;
+    line-height: 1.3;
+  }
+
+  body.work-view .work-case-v055__top span {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  body.work-view .work-case-v055__top p {
+    display: block !important;
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 8px !important;
+    line-height: 1.4;
+    letter-spacing: .055em;
+    color: rgba(240, 238, 231, .68);
+  }
+
+  body.work-view .work-case-v055__bottom,
+  body.work-view .work-case-v056 .work-case-v055__bottom {
+    position: relative !important;
+    inset: auto !important;
+    grid-column: 2;
+    grid-row: 2;
+    padding: 13px 14px 13px 6px;
+    display: grid !important;
+    align-items: center;
+    justify-content: end !important;
+    background: #151512;
+    border-top: 1px solid rgba(240, 238, 231, .13);
+  }
+
+  body.work-view .work-case-v055__open {
+    width: 44px !important;
+    height: 44px !important;
+    border-color: rgba(240, 238, 231, .62);
+    font-size: 16px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  body.home-page .work-stack,
+  body.work-view .work-cases-v055 {
+    padding-inline: 10px !important;
+    gap: 10px !important;
+  }
+
+  body.home-page .work-panel,
+  body.work-view .work-case-v055,
+  body.work-view .work-case-v056 {
+    border-radius: 15px;
+  }
+
+  body.home-page .work-panel__title p {
+    font-size: 11px !important;
+  }
+}

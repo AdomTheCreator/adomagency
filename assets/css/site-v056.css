@@ -1,0 +1,92 @@
+/* Adom Agency v0.5.6 Alpha — sticky project filter + unified full-screen project layout */
+
+/* The archive controls stay anchored under the glass header and never animate away. */
+.work-filter-v055{
+  position:sticky!important;
+  top:92px!important;
+  z-index:70!important;
+  padding:20px 0!important;
+  background:rgba(17,17,15,.78)!important;
+  border-top:1px solid rgba(240,238,231,.12);
+  border-bottom:1px solid rgba(240,238,231,.2)!important;
+  backdrop-filter:blur(22px) saturate(165%)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(165%)!important;
+  box-shadow:0 12px 40px rgba(0,0,0,.16);
+}
+.work-filter-v055__inner{
+  min-height:58px;
+  grid-template-columns:minmax(260px,1fr) auto!important;
+  align-items:center!important;
+  transform:none!important;
+  opacity:1!important;
+  transition:none!important;
+}
+.work-filter-v055__inner>div:first-child{white-space:nowrap}
+.filters--v055{flex-wrap:nowrap!important;overflow:visible!important}
+.filters--v055 .filter-button{white-space:nowrap}
+
+/* Every project now uses Barchessa da Rio's immersive full-width case layout. */
+.work-cases-v055{padding:0!important}
+.work-case-v056{
+  width:100%;
+  height:calc(100svh - 82px);
+  min-height:720px;
+  margin:0!important;
+  isolation:isolate;
+}
+.work-case-v056 + .work-case-v056{border-top:1px solid rgba(240,238,231,.2)}
+.work-case-v056 figure img{transform:scale(1.001)}
+.work-case-v056:hover figure img{transform:scale(1.018)}
+.work-case-v056:nth-of-type(even) figure img{object-position:center 56%}
+.work-case-v056:nth-of-type(5) figure img{object-position:center 45%}
+.work-case-v056 .work-case-v055__shade{
+  background:linear-gradient(180deg,rgba(17,17,15,.46) 0%,rgba(17,17,15,.08) 42%,rgba(17,17,15,.78) 100%);
+}
+.work-case-v056 .work-case-v055__top{padding-inline:max(3.2vw,32px)}
+.work-case-v056 .work-case-v055__bottom{left:max(3vw,32px);right:max(3vw,32px);bottom:max(3.2vw,34px)}
+.work-case-v056 .work-case-v055__bottom h2{max-width:80vw}
+
+/* Filtered projects disappear without leaving blank grid space. */
+.work-case-v056.hidden{display:none!important}
+
+@media(max-width:1100px){
+  .work-filter-v055{top:78px!important}
+  .work-filter-v055__inner{grid-template-columns:1fr auto!important;gap:24px!important}
+  .work-filter-v055__inner>div:first-child p{display:none}
+  .work-case-v056{height:88svh;min-height:650px}
+}
+
+@media(max-width:760px){
+  .work-filter-v055{
+    position:sticky!important;
+    top:72px!important;
+    padding:12px 0!important;
+  }
+  .work-filter-v055__inner{
+    min-height:0;
+    grid-template-columns:1fr!important;
+    gap:10px!important;
+  }
+  .work-filter-v055__inner>div:first-child{display:none!important}
+  .filters--v055{
+    width:100%;
+    display:grid!important;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:5px!important;
+  }
+  .filters--v055 .filter-button{
+    min-width:0;
+    padding:9px 5px!important;
+    font-size:8px!important;
+    letter-spacing:.04em;
+  }
+  .filters--v055 .filter-button sup{font-size:7px}
+  .work-case-v056{height:78svh;min-height:560px}
+  .work-case-v056 .work-case-v055__top{padding-inline:15px}
+  .work-case-v056 .work-case-v055__bottom{left:15px;right:15px;bottom:24px}
+  .work-case-v056 .work-case-v055__bottom h2{max-width:72vw}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .work-case-v056 figure img{transition:none!important}
+}

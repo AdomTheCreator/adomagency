@@ -1,0 +1,127 @@
+/* Adom Agency v0.5.9 Alpha — archive controls restored to the document flow */
+
+/*
+   The archive bar belongs immediately before the project list.
+   It must not follow the viewport and must never overlap the opening section.
+*/
+body.work-view{
+  --work-filter-top:initial;
+  --work-filter-height:auto;
+}
+
+body.work-view .work-filter-v055{
+  position:relative!important;
+  inset:auto!important;
+  top:auto!important;
+  right:auto!important;
+  bottom:auto!important;
+  left:auto!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:clamp(22px,2.1vw,34px) 0!important;
+  z-index:1!important;
+  overflow:visible!important;
+  background:#11110f!important;
+  border-top:1px solid rgba(240,238,231,.16)!important;
+  border-bottom:1px solid rgba(240,238,231,.22)!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+  transform:none!important;
+  translate:none!important;
+  scale:1!important;
+  transition:none!important;
+  animation:none!important;
+  will-change:auto!important;
+}
+
+body.work-view .work-filter-v055__inner{
+  width:var(--container)!important;
+  height:auto!important;
+  min-height:58px!important;
+  margin:0 auto!important;
+  display:grid!important;
+  grid-template-columns:minmax(260px,1fr) auto!important;
+  align-items:center!important;
+  gap:32px!important;
+  transform:none!important;
+  translate:none!important;
+  scale:1!important;
+  transition:none!important;
+  animation:none!important;
+}
+
+body.work-view .work-filter-v055__inner,
+body.work-view .work-filter-v055__inner > *,
+body.work-view .filters--v055,
+body.work-view .filters--v055 .filter-button{
+  transform:none!important;
+  translate:none!important;
+  transition:none!important;
+  animation:none!important;
+}
+
+body.work-view .filters--v055{
+  margin:0!important;
+  flex-wrap:wrap!important;
+  justify-content:flex-end!important;
+  overflow:visible!important;
+}
+
+body.work-view .filters--v055 .filter-button:hover,
+body.work-view .filters--v055 .filter-button:focus-visible,
+body.work-view .filters--v055 .filter-button.active{
+  transform:none!important;
+  translate:none!important;
+}
+
+/* Remove the extra top clearance that was only needed for the fixed bar. */
+body.work-view .work-hero-v057{
+  padding-top:clamp(126px,9vw,170px)!important;
+}
+
+body.work-view #project-filter,
+body.work-view #work-cases{
+  scroll-margin-top:96px;
+}
+
+@media(max-width:1120px){
+  body.work-view .work-filter-v055__inner{
+    grid-template-columns:1fr auto!important;
+    gap:20px!important;
+  }
+  body.work-view .work-filter-v055__inner>div:first-child p{display:none!important}
+}
+
+@media(max-width:760px){
+  body.work-view .work-hero-v057{
+    padding-top:105px!important;
+  }
+  body.work-view .work-filter-v055{
+    padding:18px 0!important;
+  }
+  body.work-view .work-filter-v055__inner{
+    grid-template-columns:1fr!important;
+    gap:16px!important;
+  }
+  body.work-view .work-filter-v055__inner>div:first-child{
+    display:flex!important;
+    justify-content:space-between!important;
+  }
+  body.work-view .work-filter-v055__inner>div:first-child p{display:none!important}
+  body.work-view .filters--v055{
+    width:100%!important;
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:7px!important;
+  }
+  body.work-view .filters--v055 .filter-button{
+    min-width:0!important;
+    padding:10px 8px!important;
+    font-size:9px!important;
+    letter-spacing:.05em!important;
+    white-space:nowrap!important;
+  }
+}

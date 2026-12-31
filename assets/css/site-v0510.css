@@ -1,0 +1,271 @@
+/* Adom Agency v0.5.10 Alpha — accessible acid accents on light surfaces */
+
+:root{
+  --acid-readable:#4f6500;
+  --acid-marker:linear-gradient(
+    180deg,
+    transparent 0,
+    transparent 73%,
+    var(--acid) 73%,
+    var(--acid) 94%,
+    transparent 94%,
+    transparent 100%
+  );
+}
+
+/*
+   The fluorescent acid remains unchanged for panels, buttons, badges and
+   graphic details. On the ivory background, highlighted display words use
+   black lettering over an acid marker instead of low-contrast acid text.
+*/
+.page-hero--paper h1 em,
+.section-paper .agency-intro-v050 h2 em,
+.section-paper .work-home__head h2 em,
+.section-paper .services-v050__head h2 em,
+.section-paper .service-manifesto h2 em,
+.service-approach-v055__main h2 em,
+.service-chapter--paper .service-chapter__content h2 em,
+.about-copy h2 em,
+.founder-copy h2 em,
+.faq-section h2 em,
+.legal-page h1 em,
+.not-found h1 em{
+  color:var(--ink)!important;
+  font-style:normal!important;
+  background:var(--acid-marker)!important;
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+  padding-inline:.025em;
+}
+
+/* Keep the original acid treatment wherever contrast is already strong. */
+.section-ink h1 em,
+.section-ink h2 em,
+.section-ink h3 em,
+.page-hero--ink h1 em,
+.service-chapter--ink .service-chapter__content h2 em,
+.values-section h2 em,
+.process-section h2 em,
+.work-home.section-ink h2 em,
+.site-footer h2 em{
+  color:var(--acid)!important;
+  background:none!important;
+  padding-inline:0;
+}
+
+/* Acid surfaces carry black type rather than fluorescent-on-fluorescent. */
+.service-chapter--acid .service-chapter__content h2 em,
+.contact-hero h1 em,
+.brand-band-v050 h2 em,
+.numbers-section h2 em{
+  color:var(--ink)!important;
+  background:none!important;
+  padding-inline:0;
+}
+
+/* Small textual accents on ivory use a darker related tone. */
+.section-paper .acid-text,
+.section-paper [data-acid-text="true"]{
+  color:var(--acid-readable)!important;
+}
+
+/* Links remain readable on ivory; the acid becomes a glow/background cue. */
+.section-paper .line-link:hover,
+.section-paper .line-link:focus-visible,
+.section-paper .text-link:hover,
+.section-paper .text-link:focus-visible{
+  color:var(--ink)!important;
+  text-shadow:0 0 18px rgba(216,255,67,.55);
+}
+
+@media(max-width:760px){
+  :root{
+    --acid-marker:linear-gradient(
+      180deg,
+      transparent 0,
+      transparent 76%,
+      var(--acid) 76%,
+      var(--acid) 95%,
+      transparent 95%,
+      transparent 100%
+    );
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Header normalization
+   The same geometry, color treatment and scroll state are used on every
+   public page. Page-specific styles must not alter the navigation shell.
+   -------------------------------------------------------------------------- */
+:root{
+  --header-height:80px;
+  --header-float-height:76px;
+  --header-shell-max:1540px;
+}
+
+.site-header,
+body.home-page .site-header,
+body.work-view .site-header{
+  position:fixed!important;
+  z-index:900!important;
+  inset:0 0 auto!important;
+  width:100%!important;
+  height:auto!important;
+  color:var(--paper)!important;
+  mix-blend-mode:normal!important;
+  pointer-events:none!important;
+}
+
+.site-header__shell,
+body.home-page .site-header__shell,
+body.work-view .site-header__shell{
+  position:relative!important;
+  isolation:isolate!important;
+  width:100%!important;
+  height:var(--header-height)!important;
+  margin:0 auto!important;
+  border:0 solid transparent!important;
+  border-radius:0!important;
+  background:var(--ink)!important;
+  color:var(--paper)!important;
+  box-shadow:none!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  pointer-events:auto!important;
+  transition:
+    width .46s cubic-bezier(.22,.75,.2,1),
+    height .32s ease,
+    margin .46s cubic-bezier(.22,.75,.2,1),
+    border-radius .46s cubic-bezier(.22,.75,.2,1),
+    background .3s ease,
+    border-color .3s ease,
+    box-shadow .3s ease!important;
+}
+
+.site-header__shell:before{
+  content:""!important;
+  position:absolute!important;
+  z-index:0!important;
+  inset:1px!important;
+  border-radius:inherit!important;
+  pointer-events:none!important;
+  opacity:0!important;
+  background:linear-gradient(
+    118deg,
+    rgba(255,255,255,.18),
+    rgba(255,255,255,.035) 30%,
+    transparent 50%,
+    rgba(216,255,67,.06) 73%,
+    rgba(255,255,255,.08)
+  )!important;
+  transition:opacity .3s ease!important;
+}
+
+.site-header.scrolled .site-header__shell,
+body.home-page .site-header.scrolled .site-header__shell,
+body.work-view .site-header.scrolled .site-header__shell{
+  width:min(calc(100% - 32px),var(--header-shell-max))!important;
+  height:var(--header-float-height)!important;
+  margin-top:10px!important;
+  border:1px solid rgba(240,238,231,.18)!important;
+  border-radius:999px!important;
+  background:linear-gradient(135deg,rgba(31,32,31,.70),rgba(17,17,15,.50))!important;
+  -webkit-backdrop-filter:blur(24px) saturate(170%)!important;
+  backdrop-filter:blur(24px) saturate(170%)!important;
+  box-shadow:
+    0 18px 52px rgba(0,0,0,.24),
+    inset 0 1px 0 rgba(255,255,255,.15),
+    inset 0 -1px 0 rgba(255,255,255,.04)!important;
+}
+
+.site-header.scrolled .site-header__shell:before{opacity:1!important}
+
+.site-header__inner,
+.site-header.scrolled .site-header__inner,
+body.home-page .site-header__inner,
+body.work-view .site-header__inner{
+  position:relative!important;
+  z-index:1!important;
+  width:100%!important;
+  max-width:1720px!important;
+  height:100%!important;
+  margin:0 auto!important;
+  padding-inline:30px!important;
+  display:grid!important;
+  grid-template-columns:minmax(110px,1fr) auto minmax(240px,1fr)!important;
+  align-items:center!important;
+  gap:34px!important;
+}
+
+.brand--header{
+  width:max-content!important;
+  gap:0!important;
+  color:inherit!important;
+}
+.brand--header .brand-symbol{
+  width:66px!important;
+  height:27px!important;
+  color:inherit!important;
+}
+.desktop-nav{
+  justify-self:center!important;
+  align-self:stretch!important;
+  height:100%!important;
+  gap:36px!important;
+}
+.desktop-nav__link{
+  height:100%!important;
+  color:inherit!important;
+}
+.header-actions{
+  justify-self:end!important;
+  gap:0!important;
+}
+.project-cta{
+  flex:0 0 auto!important;
+}
+
+@media(max-width:1120px){
+  .site-header__inner,
+  .site-header.scrolled .site-header__inner,
+  body.home-page .site-header__inner,
+  body.work-view .site-header__inner{
+    grid-template-columns:1fr auto!important;
+    gap:20px!important;
+  }
+  .desktop-nav{display:none!important}
+  .menu-toggle{display:flex!important}
+}
+
+@media(max-width:720px){
+  :root{
+    --header-height:70px;
+    --header-float-height:66px;
+  }
+  .site-header.scrolled .site-header__shell,
+  body.home-page .site-header.scrolled .site-header__shell,
+  body.work-view .site-header.scrolled .site-header__shell{
+    width:calc(100% - 18px)!important;
+    margin-top:8px!important;
+  }
+  .site-header__inner,
+  .site-header.scrolled .site-header__inner,
+  body.home-page .site-header__inner,
+  body.work-view .site-header__inner{
+    padding-inline:16px!important;
+  }
+  .brand--header .brand-symbol{
+    width:53px!important;
+    height:23px!important;
+  }
+  .project-cta{display:none!important}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .site-header__shell,
+  .site-header__shell:before{transition:none!important}
+}
+
+.project-cta--secondary{background:rgba(240,238,231,.04)!important;border-color:rgba(240,238,231,.14)!important;color:var(--paper)!important}.project-cta--secondary i{background:rgba(240,238,231,.08)!important;color:var(--paper)!important}.project-cta--secondary:hover,.project-cta--secondary:focus-visible{box-shadow:0 0 24px rgba(216,255,67,.2)!important;border-color:rgba(216,255,67,.5)!important}
+
+/* v0.7.61 — client portal CTA */

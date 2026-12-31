@@ -1,0 +1,223 @@
+/* Adom Agency v0.5.9 Alpha — work opening, stable archive bar, logo-only header */
+
+/* Header: the symbol is enough. Keep the navigation visually balanced after removing the wordmark. */
+.site-header__inner{
+  grid-template-columns:minmax(110px,1fr) auto minmax(240px,1fr)!important;
+}
+.brand--header{
+  width:max-content;
+  gap:0!important;
+}
+.brand--header .brand-symbol{
+  width:66px;
+  height:27px;
+}
+.header-actions{gap:0!important}
+
+/* New work opening: less empty space, stronger hierarchy and no cropped display type. */
+.work-hero-v057{
+  min-height:clamp(650px,82svh,900px);
+  padding:clamp(126px,9vw,170px) 0 clamp(34px,4vw,62px);
+  background:var(--paper);
+  color:var(--ink);
+  overflow:hidden;
+  display:flex;
+}
+.work-hero-v057__frame{
+  min-height:100%;
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  gap:clamp(34px,5vh,70px);
+}
+.work-hero-v057__top{
+  display:grid;
+  grid-template-columns:minmax(190px,.7fr) minmax(320px,1.25fr) auto;
+  gap:32px;
+  align-items:start;
+  padding-top:16px;
+  border-top:1px solid currentColor;
+  font-size:10px;
+  line-height:1.4;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+}
+.work-hero-v057__top p{
+  margin:0;
+  max-width:520px;
+  justify-self:center;
+  font-size:14px;
+  line-height:1.45;
+  letter-spacing:-.01em;
+  text-transform:none;
+}
+.work-hero-v057__top em{font-style:normal;text-align:right}
+.work-hero-v057__main{
+  min-height:0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) clamp(180px,14vw,245px);
+  gap:clamp(28px,4vw,70px);
+  align-items:end;
+}
+.work-hero-v057 h1{
+  margin:0;
+  max-width:100%;
+  font-size:clamp(118px,20.4vw,350px);
+  line-height:.72;
+  letter-spacing:-.072em;
+  font-stretch:normal!important;
+  font-variation-settings:'wdth' 100!important;
+  white-space:nowrap;
+  text-indent:-.045em;
+}
+.work-hero-v057 h1 span{color:var(--acid)}
+.work-hero-v057__counter{
+  min-height:clamp(210px,19vw,300px);
+  padding:clamp(18px,1.6vw,26px);
+  background:var(--acid);
+  color:var(--ink);
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  align-items:start;
+}
+.work-hero-v057__counter>span{
+  font-size:10px;
+  letter-spacing:.11em;
+}
+.work-hero-v057__counter strong{
+  align-self:center;
+  font-size:clamp(72px,7.2vw,126px);
+  line-height:.78;
+  letter-spacing:-.075em;
+}
+.work-hero-v057__counter p{
+  margin:0;
+  max-width:170px;
+  font-size:13px;
+  line-height:1.4;
+}
+.work-hero-v057__bottom{
+  display:grid;
+  grid-template-columns:minmax(0,690px) auto;
+  justify-content:space-between;
+  align-items:end;
+  gap:32px;
+  padding-top:18px;
+  border-top:1px solid currentColor;
+}
+.work-hero-v057__bottom p{
+  margin:0;
+  max-width:690px;
+  font-size:clamp(17px,1.35vw,22px);
+  line-height:1.45;
+  letter-spacing:-.02em;
+}
+.work-hero-v057__bottom a{
+  min-width:190px;
+  height:50px;
+  padding:0 7px 0 20px;
+  border:1px solid var(--ink);
+  border-radius:999px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  transition:background-color .2s ease,color .2s ease,box-shadow .2s ease;
+}
+.work-hero-v057__bottom a i{
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:var(--ink);
+  color:var(--paper);
+  font-size:16px;
+  font-style:normal;
+}
+.work-hero-v057__bottom a:hover,
+.work-hero-v057__bottom a:focus-visible{
+  background:var(--acid);
+  color:var(--ink);
+  box-shadow:0 0 28px rgba(216,255,67,.32);
+}
+
+/* The archive bar is sticky, but never translates, shrinks or animates while scrolling. */
+.work-filter-v055{
+  position:sticky!important;
+  top:86px!important;
+  z-index:80!important;
+  padding:18px 0!important;
+  background:var(--ink)!important;
+  border-top:0!important;
+  border-bottom:1px solid rgba(240,238,231,.22)!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+  box-shadow:none!important;
+  transform:none!important;
+  transition:none!important;
+  animation:none!important;
+}
+.work-filter-v055__inner{
+  min-height:58px!important;
+  transform:none!important;
+  translate:none!important;
+  scale:1!important;
+  opacity:1!important;
+  transition:none!important;
+  animation:none!important;
+}
+.work-filter-v055__inner>*{transform:none!important;transition:none!important}
+.filters--v055,.filters--v055 .filter-button{transform:none!important;transition:none!important}
+.filters--v055 .filter-button:hover,
+.filters--v055 .filter-button:focus-visible,
+.filters--v055 .filter-button.active{
+  transform:none!important;
+}
+
+@media(max-width:1120px){
+  .site-header__inner{grid-template-columns:minmax(85px,1fr) auto minmax(205px,1fr)!important}
+  .work-hero-v057{min-height:720px}
+  .work-hero-v057 h1{font-size:clamp(110px,19.4vw,230px)}
+  .work-hero-v057__main{grid-template-columns:minmax(0,1fr) 180px}
+  .work-hero-v057__counter{min-height:220px}
+}
+
+@media(max-width:760px){
+  .site-header__inner{grid-template-columns:1fr auto!important}
+  .brand--header .brand-symbol{width:53px;height:23px}
+  .work-hero-v057{
+    min-height:auto;
+    padding:105px 0 34px;
+  }
+  .work-hero-v057__frame{gap:34px}
+  .work-hero-v057__top{
+    grid-template-columns:1fr auto;
+    gap:16px;
+  }
+  .work-hero-v057__top p{grid-column:1/-1;grid-row:2;justify-self:start;font-size:13px}
+  .work-hero-v057__main{grid-template-columns:1fr;gap:24px}
+  .work-hero-v057 h1{
+    font-size:clamp(82px,25.5vw,150px);
+    line-height:.76;
+    white-space:nowrap;
+  }
+  .work-hero-v057__counter{
+    min-height:112px;
+    grid-template-columns:1fr auto;
+    grid-template-rows:auto 1fr;
+    gap:8px 20px;
+  }
+  .work-hero-v057__counter strong{grid-column:2;grid-row:1/-1;font-size:68px;align-self:center}
+  .work-hero-v057__counter p{align-self:end;max-width:210px}
+  .work-hero-v057__bottom{grid-template-columns:1fr;gap:22px}
+  .work-hero-v057__bottom p{font-size:17px}
+  .work-hero-v057__bottom a{width:100%}
+  .work-filter-v055{top:74px!important;padding:11px 0!important}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .work-hero-v057__bottom a{transition:none!important}
+}

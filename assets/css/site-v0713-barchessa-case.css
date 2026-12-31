@@ -1,0 +1,37 @@
+/* Adom Agency v0.7.13 Alpha — Barchessa da Rio case study */
+.barchessa-case-view{--bdr-green:#263a32;--bdr-sage:#9aab91;--bdr-clay:#a85f3d;--bdr-cream:#eee8dc}
+.barchessa-case-view .case-hero{background:#d8ff43}
+.barchessa-case-view .case-hero h1{max-width:8ch}
+.barchessa-case-view .case-hero h1 span{white-space:nowrap}
+.bdr-live-cover{background:var(--bdr-green)}
+.case-browser--live,.case-browser--light,.case-browser--room{position:relative;padding:12px;background:#151714;border:1px solid rgba(255,255,255,.18);border-radius:26px;box-shadow:0 35px 90px rgba(0,0,0,.28)}
+.case-browser--light{background:#1a1b18;box-shadow:0 35px 80px rgba(17,17,15,.18)}
+.case-browser--room{align-self:stretch;background:#141512}
+.case-browser__bar span{margin-left:12px;color:rgba(240,238,231,.55);font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.case-live-frame{position:relative;height:clamp(580px,59vw,820px);overflow:hidden;border-radius:15px;background:var(--bdr-cream)}
+.case-live-frame iframe{width:100%;height:100%;border:0;background:#f5f1e8;pointer-events:none}
+.case-live-frame>a{position:absolute;right:18px;bottom:18px;z-index:3;min-height:42px;padding:0 17px;border-radius:999px;display:inline-flex;align-items:center;background:var(--acid);color:var(--ink);font-size:9px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.bdr-accommodation-section{background:#ddd5c7}
+.bdr-room-section .case-admin-layout{grid-template-columns:minmax(320px,.4fr) minmax(0,1fr);align-items:start}
+.bdr-room-section .case-admin-copy h2{max-width:9ch}
+.bdr-room-section .case-live-frame{height:760px}
+.bdr-mobile-section{background:#b9c5b4}
+.bdr-mobile-section .case-phone{background:#151714;border-color:#151714}
+.bdr-mobile-section .case-phone figure{position:relative;background:#f4efe5}
+.bdr-mobile-section .case-phone iframe{width:100%;height:100%;border:0;pointer-events:none;background:#f4efe5}
+.barchessa-case-view .case-tech{background:#eee8dc}
+.barchessa-case-view .case-final{background:var(--bdr-green)}
+.barchessa-case-view .case-final .case-button--dark{background:var(--acid);border-color:var(--acid)}
+@media(max-width:1050px){.bdr-room-section .case-admin-layout{grid-template-columns:1fr}.bdr-room-section .case-live-frame{height:700px}}
+@media(max-width:760px){
+ .barchessa-case-view .case-hero h1{font-size:clamp(62px,19vw,88px);line-height:.76}
+ .barchessa-case-view .case-hero h1 span{white-space:normal}
+ .case-browser--live,.case-browser--light,.case-browser--room{padding:6px;border-radius:14px}
+ .case-browser__bar span{font-size:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .case-live-frame{height:430px;border-radius:8px}
+ .case-live-frame iframe{width:1320px;height:850px;transform:scale(.32);transform-origin:top left}
+ .case-live-frame>a{right:9px;bottom:9px;min-height:37px;padding:0 13px;font-size:8px}
+ .bdr-room-section .case-live-frame{height:440px}
+ .bdr-mobile-section .case-phone iframe{width:390px;height:844px;transform:scale(var(--phone-scale,.42));transform-origin:top left}
+}
+@media(max-width:370px){.bdr-mobile-section .case-phone iframe{--phone-scale:.37}}

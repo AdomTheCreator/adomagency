@@ -1,0 +1,143 @@
+/* Adom Agency v0.7.32 Alpha — audit ultimi tre casi studio */
+
+/* Browser mockups: consistent box model and clipped corners. */
+.bdr-review-v0724 .case-browser,
+.villa-review-v0728 .villa-browser,
+.lecri-case-v0729 .lecri-browser{
+  box-sizing:border-box;
+  overflow:hidden;
+}
+.bdr-review-v0724 .case-live-frame,
+.villa-review-v0728 .villa-browser__viewport,
+.lecri-case-v0729 .lecri-browser__viewport{
+  box-sizing:border-box;
+  width:100%;
+  overflow:hidden;
+}
+.bdr-review-v0724 iframe,
+.villa-review-v0728 iframe,
+.lecri-case-v0729 iframe{
+  max-width:100%;
+}
+
+/* Shared phone geometry: equal bezel on every side, speaker overlaid. */
+.bdr-review-v0724 .bdr-mobile-section .case-phone,
+.villa-review-v0728 .villa-phone,
+.lecri-case-v0729 .lecri-phone{
+  position:relative;
+  width:100%;
+  max-width:390px;
+  aspect-ratio:390 / 844;
+  box-sizing:border-box;
+  padding:8px !important;
+  border-width:2px !important;
+  border-style:solid !important;
+  border-radius:44px !important;
+  overflow:hidden;
+}
+.bdr-review-v0724 .bdr-mobile-section .case-phone{
+  border-color:rgba(238,232,220,.34) !important;
+  background:#0f1714;
+}
+.villa-review-v0728 .villa-phone{
+  border-color:#27362e !important;
+  background:#0e1310;
+}
+.lecri-case-v0729 .lecri-phone{
+  border-color:#454545 !important;
+  background:#080808;
+}
+
+/* Speakers no longer alter the top bezel thickness. */
+.bdr-review-v0724 .bdr-mobile-section .case-phone::before,
+.villa-review-v0728 .villa-phone__speaker,
+.lecri-case-v0729 .lecri-phone__speaker{
+  position:absolute !important;
+  z-index:4;
+  top:13px;
+  left:50%;
+  width:29% !important;
+  height:9px !important;
+  margin:0 !important;
+  border-radius:999px;
+  transform:translateX(-50%);
+  background:#020302 !important;
+  pointer-events:none;
+}
+
+/* Viewports use the same inset on all four sides. */
+.bdr-review-v0724 .bdr-mobile-live-preview,
+.villa-review-v0728 .villa-phone__viewport,
+.lecri-case-v0729 .lecri-phone__viewport{
+  position:absolute !important;
+  inset:8px !important;
+  width:auto !important;
+  height:auto !important;
+  aspect-ratio:auto !important;
+  box-sizing:border-box;
+  overflow:hidden;
+  border-radius:35px !important;
+  background:#0a0a0a !important;
+}
+.bdr-review-v0724 .bdr-mobile-live-preview iframe,
+.villa-review-v0728 .villa-phone__viewport iframe,
+.lecri-case-v0729 .lecri-phone__viewport iframe{
+  display:block;
+  width:100% !important;
+  height:100% !important;
+  border:0 !important;
+  background:#fff;
+}
+
+/* Consistent phone grids on desktop/tablet. */
+.bdr-review-v0724 .bdr-mobile-section .case-phones,
+.villa-review-v0728 .villa-phones,
+.lecri-case-v0729 .lecri-phones{
+  align-items:start;
+}
+.bdr-review-v0724 .bdr-mobile-section .case-phone,
+.villa-review-v0728 .villa-phone,
+.lecri-case-v0729 .lecri-phone{
+  margin-inline:auto;
+}
+
+@media (max-width:760px){
+  /* A single readable phone per row: no compressed previews. */
+  .bdr-review-v0724 .bdr-mobile-section .case-phones,
+  .villa-review-v0728 .villa-phones,
+  .lecri-case-v0729 .lecri-phones{
+    grid-template-columns:1fr !important;
+    width:min(100%,330px);
+    max-width:330px !important;
+    margin-inline:auto;
+    gap:38px !important;
+  }
+  .bdr-review-v0724 .bdr-mobile-section .case-phone,
+  .villa-review-v0728 .villa-phone,
+  .lecri-case-v0729 .lecri-phone{
+    max-width:330px;
+    padding:7px !important;
+    border-radius:39px !important;
+  }
+  .bdr-review-v0724 .bdr-mobile-live-preview,
+  .villa-review-v0728 .villa-phone__viewport,
+  .lecri-case-v0729 .lecri-phone__viewport{
+    inset:7px !important;
+    border-radius:31px !important;
+  }
+  .bdr-review-v0724 .bdr-mobile-section .case-phone::before,
+  .villa-review-v0728 .villa-phone__speaker,
+  .lecri-case-v0729 .lecri-phone__speaker{
+    top:11px;
+    height:8px !important;
+  }
+}
+
+@media (max-width:370px){
+  .bdr-review-v0724 .bdr-mobile-section .case-phones,
+  .villa-review-v0728 .villa-phones,
+  .lecri-case-v0729 .lecri-phones{
+    width:min(100%,300px);
+    max-width:300px !important;
+  }
+}

@@ -1,0 +1,132 @@
+/* Adom Agency v0.7.24 Alpha — Barchessa original demo + clean static screens */
+.bdr-review-v0724 .case-live-frame{
+  height:auto!important;
+  min-height:0!important;
+  overflow:hidden;
+  background:#f4efe5;
+}
+.bdr-review-v0724 .bdr-static-screen{
+  margin:0;
+  width:100%;
+  overflow:hidden;
+  border-radius:12px;
+  background:#f4efe5;
+}
+.bdr-review-v0724 .bdr-static-screen img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:none;
+  object-fit:contain;
+  object-position:top center;
+}
+.bdr-review-v0724 .case-live-frame>a{
+  right:18px;
+  bottom:18px;
+}
+.bdr-review-v0724 .bdr-detail-section .case-browser--room,
+.bdr-review-v0724 .bdr-overview-section .case-browser--light{
+  align-self:start;
+}
+.bdr-review-v0724 .bdr-mobile-section .case-phone figure{
+  position:relative;
+  margin:0;
+  aspect-ratio:390/844;
+  overflow:hidden;
+  background:#f4efe5;
+}
+.bdr-review-v0724 .bdr-mobile-section .case-phone img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:top center;
+}
+@media(max-width:760px){
+  .bdr-review-v0724 .case-live-frame>a{
+    right:10px;
+    bottom:10px;
+  }
+  .bdr-review-v0724 .bdr-static-screen{border-radius:8px}
+  .bdr-review-v0724 .bdr-mobile-section .case-phone img{
+    transform:none!important;
+  }
+}
+
+
+/* v0.7.26 — Barchessa browser-frame cleanup */
+.bdr-review-v0724 .case-browser--live,
+.bdr-review-v0724 .case-browser--light,
+.bdr-review-v0724 .case-browser--room{
+  background:#101613 !important;
+}
+.bdr-review-v0724 .case-browser--live .case-browser__bar,
+.bdr-review-v0724 .case-browser--light .case-browser__bar,
+.bdr-review-v0724 .case-browser--room .case-browser__bar{
+  background:#101613 !important;
+}
+.bdr-review-v0724 .case-browser--live .case-live-frame,
+.bdr-review-v0724 .case-browser--light .case-live-frame,
+.bdr-review-v0724 .case-browser--room .case-live-frame{
+  background:#101613 !important;
+  border-radius:0 0 14px 14px;
+  overflow:hidden;
+}
+.bdr-review-v0724 .bdr-static-screen{
+  border-radius:0 !important;
+  background:#101613 !important;
+}
+.bdr-review-v0724 .bdr-static-screen img{
+  background:#101613;
+}
+.bdr-review-v0724 .bdr-mobile-section .case-phone figure,
+.bdr-review-v0724 .bdr-mobile-section .case-phone img{
+  background:#101613 !important;
+}
+
+/* v0.7.27 — live previews sourced directly from the untouched demo */
+.bdr-review-v0724 .bdr-desktop-live-preview{
+  position:relative;
+  width:100%;
+  aspect-ratio:16/10;
+  overflow:hidden;
+  border-radius:0 0 14px 14px;
+  background:#101613;
+}
+.bdr-review-v0724 .bdr-live-iframe{
+  display:block;
+  width:100%;
+  height:100%;
+  border:0;
+  background:#101613;
+}
+.bdr-review-v0724 .case-browser--live .case-live-frame,
+.bdr-review-v0724 .case-browser--light .case-live-frame,
+.bdr-review-v0724 .case-browser--room .case-live-frame{
+  height:auto!important;
+  min-height:0!important;
+  background:#101613!important;
+}
+.bdr-review-v0724 .case-live-frame>a{
+  z-index:3;
+}
+.bdr-review-v0724 .bdr-mobile-live-preview{
+  position:absolute;
+  inset:0;
+  overflow:hidden;
+  background:#101613;
+}
+.bdr-review-v0724 .bdr-mobile-live-preview .bdr-live-iframe{
+  width:100%;
+  height:100%;
+  border:0;
+}
+.bdr-review-v0724 .bdr-mobile-section .case-phone figure{
+  display:none!important;
+}
+@media(max-width:760px){
+  .bdr-review-v0724 .bdr-desktop-live-preview{
+    aspect-ratio:390/600;
+    border-radius:0 0 8px 8px;
+  }
+}

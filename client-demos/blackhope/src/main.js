@@ -1,0 +1,10 @@
+import { jsx as _jsx } from "react/jsx-runtime";
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './app/App.js';
+import { CartProvider } from './store/CartContext.js';
+import { RecentProvider } from './store/RecentContext.js';
+import { UIProvider } from './store/UIContext.js';
+import { AuthProvider } from './store/AuthContext.js';
+import { WishlistProvider } from './store/WishlistContext.js';
+ReactDOM.createRoot(document.getElementById('root')).render(_jsx(React.StrictMode, { children: _jsx(UIProvider, { children: _jsx(AuthProvider, { children: _jsx(WishlistProvider, { children: _jsx(CartProvider, { children: _jsx(RecentProvider, { children: _jsx(App, {}) }) }) }) }) }) }));

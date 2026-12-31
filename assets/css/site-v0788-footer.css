@@ -1,0 +1,11 @@
+/* Adom Agency v0.7.92 Alpha — shared footer contact/admin restore */
+.footer-bottom > div:last-child{
+  flex-wrap:wrap;
+  row-gap:8px;
+}
+
+@media(max-width:760px){
+  .footer-bottom > div:last-child{
+    gap:10px 18px;
+  }
+}

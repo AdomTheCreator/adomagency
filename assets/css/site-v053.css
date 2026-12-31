@@ -1,0 +1,128 @@
+/* Adom Agency v0.5.3 — liquid glass header and wider editorial typography */
+
+/* Floating navigation: transparent liquid-glass capsule only after scrolling. */
+.site-header__shell{
+  isolation:isolate;
+}
+.site-header__shell:before{
+  content:"";
+  position:absolute;
+  z-index:0;
+  inset:1px;
+  border-radius:inherit;
+  pointer-events:none;
+  opacity:0;
+  background:
+    linear-gradient(118deg,rgba(255,255,255,.17),rgba(255,255,255,.035) 29%,transparent 48%,rgba(216,255,67,.055) 72%,rgba(255,255,255,.08));
+  transition:opacity .32s ease;
+}
+.site-header__inner{position:relative;z-index:1}
+.site-header.scrolled .site-header__shell{
+  background:linear-gradient(135deg,rgba(31,33,34,.68),rgba(20,21,21,.42))!important;
+  border:1px solid rgba(240,238,231,.17);
+  -webkit-backdrop-filter:blur(24px) saturate(175%);
+  backdrop-filter:blur(24px) saturate(175%);
+  box-shadow:
+    0 18px 52px rgba(0,0,0,.25),
+    inset 0 1px 0 rgba(255,255,255,.15),
+    inset 0 -1px 0 rgba(255,255,255,.045);
+}
+.site-header.scrolled .site-header__shell:before{opacity:1}
+body.site-theme-light .site-header.scrolled .site-header__shell{
+  background:linear-gradient(135deg,rgba(240,238,231,.72),rgba(228,226,220,.46))!important;
+  color:#11110f;
+  border-color:rgba(17,17,15,.12);
+  box-shadow:0 18px 52px rgba(17,17,15,.16),inset 0 1px 0 rgba(255,255,255,.68),inset 0 -1px 0 rgba(17,17,15,.04);
+}
+
+/* Give long editorial headings a wider measure and calmer rhythm. */
+.service-manifesto__grid{
+  grid-template-columns:minmax(120px,.28fr) minmax(0,1.72fr)!important;
+  column-gap:clamp(34px,5vw,90px)!important;
+}
+.service-manifesto__grid>p{
+  grid-column:2!important;
+  max-width:720px;
+  margin:18px 0 0;
+}
+.service-manifesto h2,
+.service-chapter__content h2,
+.portfolio-intro h2,
+.agency-intro-v050__copy h2,
+.services-v050__head h2,
+.process-head h2,
+.about-copy h2,
+.values-head h2,
+.founder-copy h2,
+.contact-after h2,
+.faq-title h2{
+  text-wrap:balance;
+  overflow-wrap:normal;
+  word-break:normal;
+  letter-spacing:-.032em!important;
+  word-spacing:.035em!important;
+}
+.service-manifesto h2{
+  max-width:1320px;
+  font-size:clamp(58px,6.55vw,108px)!important;
+  line-height:.96!important;
+}
+
+/* Founder section without stock portrait. */
+.founder-grid--text-only{
+  display:block;
+}
+.founder-grid--text-only .founder-copy{
+  width:min(100%,1280px);
+  margin-left:auto;
+  display:grid;
+  grid-template-columns:minmax(120px,.32fr) minmax(0,1.68fr);
+  column-gap:clamp(36px,6vw,110px);
+}
+.founder-grid--text-only .section-number{grid-column:1;grid-row:1/5;padding-top:10px}
+.founder-grid--text-only h2,
+.founder-grid--text-only>p,
+.founder-grid--text-only blockquote,
+.founder-grid--text-only .signature{grid-column:2}
+.founder-grid--text-only h2{margin-top:0}
+.founder-grid--text-only blockquote{max-width:1000px}
+
+@media(max-width:1100px){
+  .service-manifesto__grid{grid-template-columns:110px minmax(0,1fr)!important}
+  .service-manifesto h2{font-size:clamp(54px,7.3vw,82px)!important}
+}
+
+@media(max-width:760px){
+  /* On phones, avoid giant words creating narrow, six-line blocks. */
+  .service-manifesto__grid{grid-template-columns:1fr!important;gap:24px!important}
+  .service-manifesto__grid>p{grid-column:auto!important;margin-top:0}
+  .service-manifesto h2,
+  .service-chapter__content h2,
+  .portfolio-intro h2,
+  .agency-intro-v050__copy h2,
+  .services-v050__head h2,
+  .process-head h2,
+  .about-copy h2,
+  .values-head h2,
+  .founder-copy h2,
+  .contact-after h2,
+  .faq-title h2{
+    width:100%;
+    max-width:none;
+    font-size:clamp(42px,11vw,62px)!important;
+    line-height:.98!important;
+    letter-spacing:-.035em!important;
+    word-spacing:.025em!important;
+    text-wrap:balance;
+  }
+  .service-chapter__content h2{margin-bottom:28px}
+  .founder-grid--text-only .founder-copy{display:block;margin:0}
+  .founder-grid--text-only .section-number{display:block;margin-bottom:30px;padding-top:0}
+  .founder-grid--text-only blockquote{font-size:clamp(29px,8.4vw,44px);margin:44px 0;padding-left:20px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .site-header__shell:before{transition:none}
+}
+
+.qr-service-links{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-top:24px}.qr-service-links .approach-link-v055{margin-top:0}

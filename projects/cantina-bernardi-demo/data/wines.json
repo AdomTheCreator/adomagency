@@ -1,0 +1,100 @@
+[
+  {
+    "slug": "rosso-riserva-del-gastaldo",
+    "name": "C.E. Rosso Riserva del Gastaldo DOC",
+    "category": "Rossi",
+    "denomination": "Colli Euganei DOC",
+    "image": "gastaldo.webp"
+  },
+  {
+    "slug": "cabernet-del-nonno",
+    "name": "C.E. Cabernet del Nonno DOC",
+    "category": "Rossi",
+    "denomination": "Colli Euganei DOC",
+    "image": "cabernet-nonno.webp"
+  },
+  {
+    "slug": "colli-euganei-rosso",
+    "name": "C.E. Rosso DOC",
+    "category": "Rossi",
+    "denomination": "Colli Euganei DOC",
+    "image": "colli-euganei-rosso.webp"
+  },
+  {
+    "slug": "colli-euganei-merlot",
+    "name": "C.E. Merlot DOC",
+    "category": "Rossi",
+    "denomination": "Colli Euganei DOC",
+    "image": "merlot.webp"
+  },
+  {
+    "slug": "colli-euganei-cabernet",
+    "name": "C.E. Cabernet DOC",
+    "category": "Rossi",
+    "denomination": "Colli Euganei DOC",
+    "image": "cabernet.webp"
+  },
+  {
+    "slug": "novello-veneto",
+    "name": "Novello Veneto IGT",
+    "category": "Rossi",
+    "denomination": "Veneto IGT",
+    "image": "novello.webp"
+  },
+  {
+    "slug": "rosso-veneto",
+    "name": "Rosso Veneto IGT",
+    "category": "Rossi",
+    "denomination": "Veneto IGT",
+    "image": "rosso-veneto.webp"
+  },
+  {
+    "slug": "fior-darancio-spumante",
+    "name": "Fior d’Arancio Spumante DOCG",
+    "category": "Spumanti",
+    "denomination": "Colli Euganei Fior d’Arancio DOCG",
+    "image": "fior-darancio.webp"
+  },
+  {
+    "slug": "prosecco-millesimato",
+    "name": "Prosecco Millesimato DOC",
+    "category": "Spumanti",
+    "denomination": "Prosecco DOC",
+    "image": "prosecco.webp"
+  },
+  {
+    "slug": "colli-euganei-serprino",
+    "name": "C.E. Serprino DOC",
+    "category": "Bianchi",
+    "denomination": "Colli Euganei DOC",
+    "image": "serprino.webp"
+  },
+  {
+    "slug": "la-commenda-bernardi",
+    "name": "La Commenda Bernardi DOC",
+    "category": "Bianchi",
+    "denomination": "Colli Euganei DOC",
+    "image": "la-commenda.webp"
+  },
+  {
+    "slug": "pinot-grigio-delle-venezie",
+    "name": "Pinot Grigio Delle Venezie DOC",
+    "category": "Bianchi",
+    "denomination": "Delle Venezie DOC",
+    "image": "pinot-grigio.webp"
+  },
+  {
+    "slug": "bianco-veneto",
+    "name": "Bianco Veneto IGT",
+    "category": "Bianchi",
+    "denomination": "Veneto IGT",
+    "image": "bianco-veneto.webp"
+  },
+  {
+    "slug": "rosato-frizzante",
+    "name": "Rosato Frizzante IGT",
+    "category": "Rosati",
+    "denomination": "Veneto IGT",
+    "image": "rosato-frizzante.webp"
+  }
+]

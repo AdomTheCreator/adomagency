@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#e2cca7"/>
+<circle cx="1070" cy="110" r="230" fill="#fff9ef" opacity=".45"/>
+<circle cx="80" cy="610" r="240" fill="#d3b68e" opacity=".6"/>
+<rect x="70" y="60" width="1060" height="510" rx="42" fill="#f8f2e8" opacity=".82"/>
+<image href="logo-mark.svg" x="125" y="105" width="260" height="410" preserveAspectRatio="xMidYMid meet"/>
+<text x="450" y="270" font-family="Georgia, serif" font-size="70" fill="#100e0f">Calde Nanne</text>
+<text x="450" y="350" font-family="Georgia, serif" font-size="70" fill="#100e0f">di Milly</text>
+<text x="454" y="415" font-family="Arial, sans-serif" font-size="27" letter-spacing="2" fill="#6f6358">COMFORT TESSILE PER CANI E GATTI</text>
+</svg>

@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=DM+Sans:wght@400;500;600&display=swap');
+
+:root{
+  --acid:#d8ff43;
+  --paper:#f0eee7;
+  --ink:#11110f;
+  --sans:'DM Sans',Arial,sans-serif;
+  --display:'Archivo','Arial Black',Arial,sans-serif;
+  --container:min(94vw,1560px);
+}
+
+body{font-family:var(--sans);background:var(--paper);color:var(--ink)}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+
+/* Header */
+.site-header{height:94px;mix-blend-mode:difference;color:#fff}
+.site-header.scrolled{height:76px}
+.site-header__inner{display:grid;grid-template-columns:minmax(220px,1fr) auto minmax(220px,1fr);gap:28px;align-items:center}
+.brand{gap:13px;align-items:center}
+.brand-symbol{display:block;width:58px;height:24px;background:currentColor;-webkit-mask:url('../img/adom-logo.svg') center/contain no-repeat;mask:url('../img/adom-logo.svg') center/contain no-repeat;flex:0 0 auto}
+.brand__wordmark{font-family:var(--display);font-stretch:120%;font-size:12px;font-weight:800;letter-spacing:.065em;white-space:nowrap}
+.desktop-nav{justify-self:center;display:flex;gap:34px}
+.desktop-nav a{font-size:12px;letter-spacing:.04em;text-transform:none;font-weight:500}
+.desktop-nav a:after{bottom:-8px;height:2px;background:var(--acid)}
+.header-reel{justify-self:end;display:inline-flex;align-items:center;gap:14px;border:1px solid currentColor;border-radius:999px;padding:10px 13px 10px 18px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;transition:background .25s,color .25s,border-color .25s,box-shadow .25s}
+.header-reel i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:currentColor;color:var(--ink);font-style:normal;font-size:9px}
+.header-reel:hover{background:var(--acid);color:var(--ink);border-color:var(--acid);box-shadow:0 0 28px rgba(216,255,67,.38)}
+.menu-toggle{justify-self:end}
+
+.menu-panel__nav strong,.menu-panel__aside>p{font-family:var(--display);font-stretch:120%;font-style:normal}
+.menu-panel__nav strong{letter-spacing:-.07em;line-height:.78}
+.menu-panel__nav em{font-family:var(--sans);font-style:normal;font-size:14px}
+.menu-panel__nav a:hover{padding-left:0;color:rgba(17,17,15,.55)}
+.menu-panel__ticker div{font-family:var(--display);font-stretch:120%;letter-spacing:.02em}
+
+/* Buttons: fixed position, light-only feedback */
+.magnetic,.magnetic:hover,.magnetic:focus{transform:none!important}
+.circle-link,.pill-link,.ink-button,.submit-project,.filter-button,.menu-close,.login-button,.line-link,.header-reel,.contact-orbit,.page-shape{transition:background-color .24s ease,color .24s ease,border-color .24s ease,box-shadow .24s ease,opacity .24s ease!important;transform:none!important}
+.circle-link:hover,.contact-orbit:hover,.page-shape:hover{background:var(--acid)!important;color:var(--ink)!important;border-color:var(--acid)!important;box-shadow:0 0 34px rgba(216,255,67,.42)!important;transform:none!important}
+.pill-link:hover,.ink-button:hover,.submit-project:hover,.filter-button:hover,.menu-close:hover,.login-button:hover,.line-link:hover{box-shadow:0 0 28px rgba(216,255,67,.34);transform:none!important}
+
+.circle-link.icon-only{width:138px;height:138px;min-width:138px;border:1px solid currentColor;border-radius:50%;display:grid!important;place-items:center!important;padding:0!important;text-align:center;overflow:hidden}
+.circle-link.icon-only i{display:block!important;margin:0!important;padding:0!important;font-style:normal;font-size:34px;line-height:1;position:static!important;transform:none!important}
+
+/* Wide display type */
+.hero-v050 h1,.agency-intro-v050 h2,.work-home__head h2,.services-v050__head h2,.process-head h2,.studio-notes__title h2,.mega-cta__link,.footer-statement h2,.page-hero h1,.portfolio-intro h2,.project-tile h2,.portfolio-quote blockquote,.service-manifesto h2,.service-chapter__content h2,.engagement-head h2,.faq-title h2,.about-copy h2,.values-head h2,.founder-copy h2,.contact-hero h1,.contact-aside h2,.contact-after h2,.legal-page h1,.not-found h1{
+  font-family:var(--display)!important;
+  font-stretch:125%;
+  font-style:normal;
+  font-weight:800;
+  letter-spacing:-.075em;
+}
+.hero-v050 h1 em,.agency-intro-v050 h2 em,.work-home__head h2 em,.services-v050__head h2 em,.process-head h2 em,.studio-notes__title h2 em,.page-hero h1 em,.service-manifesto h2 em,.service-chapter__content h2 em,.about-copy h2 em,.values-head h2 em,.founder-copy h2 em,.contact-hero h1 em{font-family:inherit!important;font-style:normal!important;color:var(--acid)}
+
+/* Home hero */
+.hero-v050{padding:150px 0 72px;min-height:88svh;display:flex;flex-direction:column;justify-content:flex-end}
+.hero-v050__intro{display:grid;grid-template-columns:1fr minmax(320px,620px);gap:40px;padding-bottom:24px;border-bottom:1px solid rgba(240,238,231,.26);font-size:12px}
+.hero-v050__intro span{text-transform:uppercase;letter-spacing:.1em;color:var(--acid)}
+.hero-v050__intro p{margin:0;justify-self:end;max-width:620px}
+.hero-v050__title{padding:42px 0 32px;overflow:hidden}
+.hero-v050 h1{margin:0;font-size:clamp(72px,11.2vw,180px);line-height:.77;color:var(--paper)}
+.hero-v050 h1 span{display:block;white-space:nowrap}
+.hero-v050 h1 span:nth-child(2){padding-left:8vw}
+.hero-v050 h1 span:nth-child(3){color:var(--acid)}
+.hero-v050__bottom{display:grid;grid-template-columns:minmax(260px,650px) auto;gap:50px;align-items:end;padding-top:23px;border-top:1px solid rgba(240,238,231,.26)}
+.hero-v050__bottom p{font-size:clamp(18px,1.6vw,25px);line-height:1.25;margin:0}
+.line-link{justify-self:end;border-bottom:1px solid currentColor;padding:9px 0;display:inline-flex;gap:35px;align-items:center;text-transform:uppercase;font-size:11px;letter-spacing:.08em}
+.line-link:hover{color:var(--acid)}
+.line-link i{font-style:normal;font-size:19px}
+
+/* Clean showreel: one uninterrupted media block */
+.showreel-v050{padding:0 0 92px}
+.showreel-v050__head{display:flex;justify-content:space-between;align-items:end;padding:18px 0 22px;border-top:1px solid rgba(240,238,231,.24);font-size:11px}
+.showreel-v050__head span{color:var(--acid);letter-spacing:.1em}
+.showreel-v050__head p{margin:0;max-width:480px;text-align:right;color:rgba(240,238,231,.7)}
+.showreel-v050__media{display:block;position:relative;height:min(68vw,820px);padding:0;border:0;background:transparent;overflow:hidden;cursor:pointer;color:var(--paper)}
+.showreel-v050__media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,15,.06),rgba(17,17,15,.34));transition:background .25s ease}
+.showreel-v050__media img{transform:none!important;transition:filter .25s ease,scale .5s ease}
+.showreel-v050__media:hover img{filter:brightness(.82);scale:1.01}
+.showreel-v050__play{position:absolute;z-index:2;left:50%;top:50%;translate:-50% -50%;width:132px;height:132px;border:1px solid var(--paper);border-radius:50%;display:grid;place-items:center;font-size:22px;line-height:1;padding-left:4px;transition:background .25s,color .25s,box-shadow .25s}
+.showreel-v050__media:hover .showreel-v050__play{background:var(--acid);border-color:var(--acid);color:var(--ink);box-shadow:0 0 38px rgba(216,255,67,.4)}
+.showreel-v050__time{position:absolute;z-index:2;right:24px;bottom:20px;font-size:11px;letter-spacing:.08em}
+
+/* Intro */
+.agency-intro-v050{padding:150px 0}
+.agency-intro-v050__grid{display:grid;grid-template-columns:.55fr 2.2fr auto;gap:6vw;align-items:start}
+.agency-intro-v050__copy h2{font-size:clamp(62px,8vw,126px);line-height:.82;margin:0;max-width:1100px}
+.agency-intro-v050__copy p{font-size:clamp(19px,1.8vw,28px);line-height:1.3;max-width:760px;margin:45px 0 0}
+.agency-intro-v050 .circle-link{align-self:end}
+
+/* Selected work */
+.work-home{padding:130px 0 0}
+.work-home__head{padding-bottom:70px}
+.work-home__head h2{font-size:clamp(70px,9vw,145px);line-height:.78;margin:24px 0 0}
+.work-panel__title h3{font-family:var(--display)!important;font-stretch:125%;font-style:normal!important;font-weight:800;letter-spacing:-.075em;line-height:.75}
+.work-panel__title p{max-width:440px}
+.work-panel figure:after{background:linear-gradient(180deg,transparent 55%,rgba(17,17,15,.55))}
+
+/* Services */
+.services-v050{padding:140px 0}
+.services-v050__head{display:grid;grid-template-columns:1fr 2.3fr 1fr;gap:5vw;align-items:end;margin-bottom:70px}
+.services-v050__head h2{font-size:clamp(66px,8.6vw,140px);line-height:.8;margin:0}
+.services-v050__head p{margin:0;font-size:18px;line-height:1.35}
+.service-line{grid-template-columns:55px 1.4fr minmax(180px,.65fr) 34px;align-items:center}
+.service-line h3{font-family:var(--display)!important;font-stretch:120%;font-weight:750;letter-spacing:-.05em;line-height:.9;font-size:clamp(34px,4.5vw,72px)}
+.service-line:hover{padding-left:0!important;color:var(--ink)}
+.service-line:hover h3{color:var(--ink)}
+.service-line:hover i{background:var(--acid);box-shadow:0 0 22px rgba(216,255,67,.45)}
+.service-line i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-style:normal;transition:background .2s,box-shadow .2s}
+
+/* Acid brand band */
+.brand-band-v050{background:var(--acid);color:var(--ink);overflow:hidden;border-block:1px solid var(--ink);padding-bottom:100px}
+.brand-band-v050__text{font-family:var(--display);font-stretch:125%;font-size:clamp(70px,12vw,190px);font-weight:850;letter-spacing:-.075em;line-height:.72;white-space:nowrap;translate:-8% 0;padding:62px 0 82px}
+.brand-band-v050__grid{display:grid;grid-template-columns:1.1fr 1fr;gap:10vw;align-items:end;border-top:1px solid var(--ink);padding-top:38px}
+.brand-band-v050__mark{width:min(46vw,620px);aspect-ratio:2.74/1;background:var(--ink);-webkit-mask:url('../img/adom-logo.svg') center/contain no-repeat;mask:url('../img/adom-logo.svg') center/contain no-repeat}
+.brand-band-v050 h2{font-family:var(--display);font-stretch:125%;font-size:clamp(56px,6vw,98px);line-height:.83;letter-spacing:-.07em;margin:28px 0 24px}
+.brand-band-v050 p{font-size:19px;max-width:480px}
+
+/* Process and notes */
+.process-head h2{font-size:clamp(68px,9vw,145px);line-height:.78}
+.process-row h3{font-family:var(--display)!important;font-stretch:125%;font-style:normal!important;font-weight:800;letter-spacing:-.06em}
+.process-row:hover{padding-left:0!important}
+.studio-notes__title h2{font-size:clamp(66px,8vw,128px);line-height:.8}
+.note-card h3{font-family:var(--display);font-stretch:115%;font-weight:750;letter-spacing:-.04em;line-height:.95}
+
+/* Footer */
+.mega-cta__link{line-height:.72;letter-spacing:-.075em}
+.mega-cta__link:hover{background:var(--acid);color:var(--ink);box-shadow:inset 0 0 70px rgba(17,17,15,.08)}
+.footer-statement h2{line-height:.9;letter-spacing:-.06em}
+.footer-statement h2 span{font-family:var(--sans);font-size:.26em;font-weight:400;letter-spacing:0;display:block;margin-top:22px}
+.brand--footer .brand-symbol{width:64px;height:28px}
+
+/* Internal page titles */
+.page-hero h1{font-size:clamp(78px,12vw,188px);line-height:.74!important}
+.page-hero h1 em{color:inherit}
+.page-shape{display:grid!important;place-items:center!important;border-radius:50%;padding:0!important;line-height:1}
+.portfolio-intro h2,.service-manifesto h2,.about-copy h2,.contact-hero h1{line-height:.8!important}
+.portfolio-quote blockquote{font-style:normal!important}
+.project-tile figure span{font-family:var(--sans);text-transform:uppercase;font-size:10px;letter-spacing:.08em}
+.service-chapter__content h2,.founder-copy h2{font-style:normal!important}
+.contact-hero h1{font-size:clamp(80px,11vw,176px)}
+.contact-orbit{display:grid!important;place-items:center!important;padding:0!important}
+.contact-orbit span{display:none!important}
+.contact-orbit i{position:static!important;margin:0!important;font-size:32px;font-style:normal;line-height:1}
+.submit-project:hover{background:var(--acid);color:var(--ink)}
+
+/* Login logo */
+.login-logo{display:block;width:66px;height:28px;background:#fff;-webkit-mask:url('../img/adom-logo.svg') center/contain no-repeat;mask:url('../img/adom-logo.svg') center/contain no-repeat}
+
+@media(max-width:1000px){
+  .site-header__inner{grid-template-columns:1fr auto}.desktop-nav,.header-reel{display:none}.menu-toggle{display:flex}
+  .hero-v050{padding-top:125px;min-height:auto}
+  .hero-v050 h1{font-size:clamp(62px,12.8vw,120px)}
+  .hero-v050 h1 span{white-space:normal}
+  .agency-intro-v050__grid{grid-template-columns:1fr 3fr}.agency-intro-v050 .circle-link{grid-column:2}
+  .services-v050__head{grid-template-columns:1fr}.services-v050__head p{max-width:600px}
+  .brand-band-v050__grid{grid-template-columns:1fr}.brand-band-v050__mark{width:70vw}
+}
+
+@media(max-width:720px){
+  .site-header{height:74px}.brand-symbol{width:48px;height:20px}.brand__wordmark{font-size:10px}
+  .hero-v050{padding:110px 0 55px}
+  .hero-v050__intro{grid-template-columns:1fr;gap:12px}.hero-v050__intro p{justify-self:start}
+  .hero-v050__title{padding:28px 0}
+  .hero-v050 h1{font-size:clamp(53px,16vw,92px);line-height:.79}
+  .hero-v050 h1 span:nth-child(2){padding-left:0}
+  .hero-v050__bottom{grid-template-columns:1fr;gap:25px}.line-link{justify-self:start}
+  .showreel-v050{padding-bottom:65px}.showreel-v050__head{align-items:start;gap:25px}.showreel-v050__head p{max-width:58%;text-align:right}
+  .showreel-v050__media{height:72svh;min-height:460px}.showreel-v050__play{width:96px;height:96px}
+  .agency-intro-v050{padding:90px 0}.agency-intro-v050__grid{grid-template-columns:1fr}.agency-intro-v050__copy h2{font-size:15vw}.agency-intro-v050 .circle-link{grid-column:auto}.circle-link.icon-only{width:105px;height:105px;min-width:105px}.circle-link.icon-only i{font-size:27px}
+  .work-home{padding-top:90px}.work-home__head h2{font-size:17vw}
+  .services-v050{padding:90px 0}.services-v050__head h2{font-size:15vw}.service-line{grid-template-columns:32px 1fr 32px}.service-line p{display:none}.service-line h3{font-size:9vw}
+  .brand-band-v050{padding-bottom:70px}.brand-band-v050__text{font-size:22vw;padding:45px 0 60px}.brand-band-v050__mark{width:88vw}.brand-band-v050 h2{font-size:15vw}
+  .page-hero h1,.contact-hero h1{font-size:20vw}
+  .mega-cta__eyebrow{display:grid;gap:8px}
+}
+
+@media(prefers-reduced-motion:reduce){.showreel-v050__media img{transition:none}.header-reel,.circle-link,.service-line i{transition:none}}

@@ -1,0 +1,221 @@
+/* Adom Agency v0.5.2 — viewport-safe typography and full-bleed projects */
+
+/* Prevent decorative display copy from escaping the viewport. */
+html,body{max-width:100%;overflow-x:clip}
+
+/* Home hero: preserve the monumental scale without cropping the longest line. */
+.hero-v050__title{overflow:visible!important}
+.hero-v050 h1{
+  width:100%;
+  max-width:100%;
+  font-size:clamp(66px,8.25vw,146px)!important;
+  line-height:.88!important;
+  letter-spacing:-.042em!important;
+}
+.hero-v050 h1 span{max-width:100%}
+.hero-v050 h1 span:nth-child(2){padding-left:4.2vw}
+
+/* More deliberate CTA for the hero. It stays still and only changes light/colour. */
+.hero-v050__bottom .line-link{
+  min-width:196px;
+  min-height:56px;
+  justify-content:space-between;
+  gap:24px;
+  padding:6px 7px 6px 22px;
+  border:1px solid rgba(216,255,67,.72);
+  border-radius:999px;
+  color:var(--acid);
+  background:transparent;
+  text-decoration:none;
+  box-shadow:none;
+}
+.hero-v050__bottom .line-link i{
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:var(--acid);
+  color:var(--ink);
+  font-size:18px;
+}
+.hero-v050__bottom .line-link:hover,
+.hero-v050__bottom .line-link:focus-visible{
+  color:var(--ink);
+  background:var(--acid);
+  border-color:var(--acid);
+  box-shadow:0 0 34px rgba(216,255,67,.34);
+}
+
+/* Selected projects: every image now fills its entire panel. */
+.work-stack{background:var(--ink);border:0!important;gap:1px}
+.work-panel,
+.work-panel--b,
+.work-panel--c{
+  position:relative;
+  isolation:isolate;
+  min-height:100svh;
+  padding:28px max(3vw,28px) 48px;
+  display:flex!important;
+  flex-direction:column;
+  justify-content:space-between;
+  overflow:hidden;
+  background:var(--ink)!important;
+  color:var(--paper)!important;
+}
+.work-panel:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  background:linear-gradient(180deg,rgba(17,17,15,.42) 0%,rgba(17,17,15,.08) 42%,rgba(17,17,15,.76) 100%);
+  pointer-events:none;
+}
+.work-panel figure,
+.work-panel--b figure,
+.work-panel--c figure{
+  position:absolute!important;
+  z-index:-2;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  min-height:0!important;
+  margin:0!important;
+  grid-column:auto!important;
+  grid-row:auto!important;
+  aspect-ratio:auto!important;
+  clip-path:none!important;
+  overflow:hidden;
+}
+.work-panel figure:after{display:none!important}
+.work-panel figure img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter:saturate(.8) contrast(1.03) brightness(.8)!important;
+  transform:none!important;
+  scale:1!important;
+  transition:filter .28s ease!important;
+}
+.work-panel:hover figure img{transform:none!important;scale:1!important;filter:saturate(.88) contrast(1.03) brightness(.72)!important}
+.work-panel__meta{
+  position:relative;
+  z-index:2;
+  width:100%;
+  grid-column:auto!important;
+  grid-row:auto!important;
+  color:var(--paper)!important;
+}
+.work-panel__title,
+.work-panel--b .work-panel__title{
+  position:relative;
+  z-index:2;
+  width:100%;
+  padding:0!important;
+  grid-column:auto!important;
+  grid-row:auto!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(260px,390px);
+  gap:50px;
+  align-items:end;
+  color:var(--paper)!important;
+}
+.work-panel__title h3{
+  margin:0!important;
+  font-size:clamp(72px,9vw,154px)!important;
+  line-height:.82!important;
+  color:var(--paper)!important;
+}
+.work-panel__title p,
+.work-panel--b .work-panel__title p{
+  justify-self:end;
+  align-self:end;
+  max-width:390px;
+  margin:0;
+  font-size:16px;
+  line-height:1.55;
+  color:rgba(240,238,231,.82)!important;
+}
+
+/* The acid statement is a complete centered phrase, not a cropped marquee. */
+.brand-band-v050__text{
+  width:100%;
+  max-width:100%;
+  padding:68px max(3vw,24px) 82px!important;
+  translate:0 0!important;
+  transform:none!important;
+  white-space:nowrap;
+  text-align:center;
+  font-size:clamp(54px,5.15vw,100px)!important;
+  line-height:.92!important;
+  letter-spacing:-.035em!important;
+  word-spacing:.06em;
+}
+
+/* Keep the process title on one line and give every column enough space. */
+.process-head{
+  grid-template-columns:140px minmax(0,2.15fr) minmax(300px,.85fr)!important;
+  gap:3vw!important;
+  align-items:end;
+}
+.process-head h2{
+  white-space:nowrap;
+  font-size:clamp(62px,6.7vw,116px)!important;
+  line-height:.94!important;
+}
+.process-head p{max-width:460px}
+
+/* The final CTA must always fit inside the viewport. */
+.mega-cta__link{
+  width:100%;
+  max-width:100%;
+  box-sizing:border-box;
+  justify-content:space-between!important;
+  gap:30px!important;
+  padding:72px clamp(24px,4.2vw,82px) 94px!important;
+  overflow:hidden;
+  white-space:nowrap;
+  font-size:clamp(78px,10.8vw,206px)!important;
+  line-height:.9!important;
+  letter-spacing:-.045em!important;
+}
+.mega-cta__link span{min-width:0}
+.mega-cta__link i{flex:0 0 auto;font-size:.38em!important}
+
+@media(max-width:1120px){
+  .hero-v050 h1{font-size:clamp(64px,9vw,104px)!important}
+  .process-head{grid-template-columns:1fr!important;gap:24px!important}
+  .process-head h2{font-size:clamp(58px,10vw,104px)!important}
+  .process-head p{grid-column:auto!important}
+  .work-panel{min-height:82svh}
+}
+
+@media(max-width:720px){
+  .hero-v050 h1{
+    font-size:clamp(42px,12.2vw,76px)!important;
+    line-height:.94!important;
+    letter-spacing:-.035em!important;
+  }
+  .hero-v050 h1 span:nth-child(2){padding-left:0}
+  .hero-v050__bottom .line-link{justify-self:start;min-width:184px;min-height:52px;padding-left:19px}
+  .hero-v050__bottom .line-link i{width:38px;height:38px}
+  .work-panel,.work-panel--b,.work-panel--c{min-height:78svh;padding:20px 16px 30px}
+  .work-panel__meta{grid-template-columns:34px 1fr auto!important}
+  .work-panel__title,.work-panel--b .work-panel__title{grid-template-columns:1fr!important;gap:18px}
+  .work-panel__title h3{font-size:15vw!important;line-height:.88!important}
+  .work-panel__title p,.work-panel--b .work-panel__title p{justify-self:start;max-width:90%;font-size:14px}
+  .brand-band-v050__text{
+    white-space:normal;
+    text-wrap:balance;
+    font-size:14vw!important;
+    line-height:.94!important;
+    padding:48px 16px 58px!important;
+  }
+  .process-head h2{font-size:clamp(42px,12.5vw,66px)!important;white-space:nowrap}
+  .mega-cta__eyebrow{padding-inline:15px}
+  .mega-cta__link{
+    font-size:13.2vw!important;
+    gap:14px!important;
+    padding:58px 15px 72px!important;
+  }
+}

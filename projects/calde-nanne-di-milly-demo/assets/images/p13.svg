@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="t d">
+    <title id="t">Borsa Coccola</title><desc id="d">Immagine del prodotto Borsa Coccola</desc>
+    <rect width="1200" height="900" fill="#ead9bd"/>
+    <circle cx="990" cy="120" r="180" fill="#f8f2e8" opacity=".35"/>
+    <circle cx="150" cy="760" r="210" fill="#f8f2e8" opacity=".22"/>
+    <path d="M0 745 Q300 690 600 740 T1200 720 V900 H0Z" fill="#f8f2e8" opacity=".65"/>
+    
+        <path d="M380 420 Q620 350 860 420 L905 700 Q620 755 335 700Z" fill="#d2b892" stroke="#7e6652" stroke-opacity=".25" stroke-width="4"/>
+        <path d="M470 430 C485 280 755 280 770 430" fill="none" stroke="#7e6652" stroke-opacity=".55" stroke-width="28" stroke-linecap="round"/>
+        <rect x="530" y="500" width="180" height="120" rx="24" fill="#f8f2e8" opacity=".45"/>
+        
+    
+        <ellipse cx="620" cy="445" rx="105" ry="88" fill="#7e6652"/>
+        <path d="M545 395 L558 300 L610 370Z M695 370 L748 300 L742 402Z" fill="#7e6652"/>
+        <ellipse cx="584" cy="438" rx="10" ry="13" fill="#f8f2e8"/><ellipse cx="658" cy="438" rx="10" ry="13" fill="#f8f2e8"/>
+        <path d="M613 468 Q620 476 627 468" stroke="#f8f2e8" stroke-width="5" fill="none" stroke-linecap="round"/>
+        
+    <text x="70" y="90" font-family="Georgia, serif" font-size="28" fill="#7e6652" opacity=".65">Calde Nanne di Milly</text>
+    <text x="70" y="130" font-family="Arial, sans-serif" font-size="18" fill="#7e6652" opacity=".5">comfort tessile artigianale</text>
+    </svg>

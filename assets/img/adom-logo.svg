@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="1301.4219"
+   height="475.35599"
+   viewBox="0 0 1301.4219 475.35599"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath2">
+      <path
+         d="M 0,1080 H 1080 V 0 H 0 Z"
+         transform="translate(-909.14552,-539.99611)"
+         id="path2" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath4">
+      <path
+         d="M 0,1080 H 1080 V 0 H 0 Z"
+         transform="translate(-451.30911,-539.99611)"
+         id="path4" />
+    </clipPath>
+  </defs>
+  <g
+     id="layer-MC0"
+     transform="translate(-69.289483,-482.32254)">
+    <path
+       id="path1"
+       d="m 0,0 h -0.005 l -105.527,158.223 c -8.347,12.515 -22.395,20.031 -37.438,20.031 h -56.672 v 0.008 h -137.421 -280.605 l -2.076,-3.113 h 222.319 L -368.283,131.454 -280.608,0 h 0.489 l -0.335,-0.224 118.737,-178.031 h 280.605 z"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,-1.3333333,1212.194,720.0052)"
+       clip-path="url(#clipPath2)" />
+    <path
+       id="path3"
+       d="m 0,0 h -143.181 -113.346 c -15.042,0 -29.09,-7.517 -37.437,-20.031 l -105.378,-157.999 0.336,-0.225 h 280.119 L -71.59,-107.34 -2.077,-3.113 H 139.5 L 137.423,0 Z"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,-1.3333333,601.74547,720.0052)"
+       clip-path="url(#clipPath4)" />
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+/* v0.6.5 — reliable section navigation and page transition */
+
+/* The transition is visible immediately on the destination page and is
+   released only after window.load. The logo replaces the old ADOM word. */
+.page-wipe{
+  display:grid;
+  place-items:center;
+  transform:translateY(-101%);
+  pointer-events:none;
+  overflow:hidden;
+  animation:none!important;
+  transition:transform .72s cubic-bezier(.76,0,.24,1);
+  will-change:transform;
+}
+.page-wipe.is-entering,
+.page-wipe.is-leaving{
+  transform:translateY(0);
+  pointer-events:all;
+}
+.page-wipe.is-entering.is-ready{
+  transform:translateY(-101%);
+}
+.page-wipe__logo{
+  display:block;
+  width:clamp(112px,14vw,210px);
+  aspect-ratio:1301.4219/475.35599;
+  background:var(--ink);
+  -webkit-mask:url('../img/adom-logo.svg') center/contain no-repeat;
+  mask:url('../img/adom-logo.svg') center/contain no-repeat;
+}
+
+/* The fixed header must not cover the selected destination. */
+section[id], article[id], div[id]{
+  scroll-margin-top:clamp(105px,9vw,145px);
+}
+
+@media(max-width:760px){
+  .page-wipe__logo{width:128px}
+  section[id], article[id], div[id]{scroll-margin-top:92px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .page-wipe{transition-duration:.01ms!important}
+}
+
+/* Contact form / Supabase v0.7.6 */
+.form-row--privacy{padding-top:4px}.privacy-check{display:flex!important;align-items:flex-start;gap:12px;font-size:12px!important;line-height:1.55!important;text-transform:none!important;letter-spacing:0!important}.privacy-check input{width:18px!important;height:18px!important;min-width:18px;margin-top:2px;accent-color:var(--ink)}.privacy-check a{text-decoration:underline;text-underline-offset:3px}.form-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}.submit-project:disabled{cursor:wait;opacity:.62}.form-feedback.error{border-color:rgba(170,39,28,.4);color:#8b241c}.form-feedback.visible{display:block}

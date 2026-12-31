@@ -1,0 +1,42 @@
+/* Adom Agency v0.7.33 Alpha — definitive Barchessa iframe fix */
+.bdr-review-v0724 .bdr-desktop-live-preview,
+.bdr-review-v0724 .bdr-mobile-live-preview{
+  width:100% !important;
+  min-width:0 !important;
+  max-width:100% !important;
+  overflow:hidden !important;
+}
+
+.bdr-review-v0724 iframe.bdr-live-iframe,
+.bdr-review-v0724 .case-live-frame iframe,
+.bdr-review-v0724 .bdr-mobile-live-preview iframe{
+  display:block !important;
+  position:static !important;
+  width:100% !important;
+  min-width:0 !important;
+  max-width:none !important;
+  height:100% !important;
+  border:0 !important;
+  margin:0 !important;
+  padding:0 !important;
+  transform:none !important;
+  transform-origin:top left !important;
+  zoom:1 !important;
+}
+
+@media (max-width:760px){
+  .bdr-review-v0724 .bdr-desktop-live-preview{
+    width:100% !important;
+    aspect-ratio:390 / 600 !important;
+  }
+  .bdr-review-v0724 .bdr-desktop-live-preview iframe{
+    width:100% !important;
+    height:100% !important;
+    transform:none !important;
+  }
+  .bdr-review-v0724 .bdr-mobile-live-preview iframe{
+    width:100% !important;
+    height:100% !important;
+    transform:none !important;
+  }
+}

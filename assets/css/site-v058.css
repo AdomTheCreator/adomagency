@@ -1,0 +1,133 @@
+/* Adom Agency v0.5.9 Alpha — archive controls locked to the viewport */
+
+/*
+   The project archive is intentionally FIXED, not sticky.
+   Sticky elements travel with the document until they reach their offset;
+   this bar must never change its screen position.
+*/
+body.work-view{
+  --work-filter-top:86px;
+  --work-filter-height:74px;
+}
+
+body.work-view .work-filter-v055{
+  position:fixed!important;
+  inset:var(--work-filter-top) 0 auto 0!important;
+  top:var(--work-filter-top)!important;
+  left:0!important;
+  right:0!important;
+  width:100%!important;
+  height:var(--work-filter-height)!important;
+  min-height:var(--work-filter-height)!important;
+  margin:0!important;
+  padding:8px 0!important;
+  z-index:850!important;
+  overflow:visible!important;
+  background:#11110f!important;
+  border:0!important;
+  border-bottom:1px solid rgba(240,238,231,.22)!important;
+  box-shadow:none!important;
+  transform:none!important;
+  translate:none!important;
+  scale:1!important;
+  transition:none!important;
+  animation:none!important;
+  will-change:auto!important;
+}
+
+body.work-view .work-filter-v055__inner{
+  width:var(--container)!important;
+  height:100%!important;
+  min-height:0!important;
+  margin:0 auto!important;
+  display:grid!important;
+  grid-template-columns:minmax(260px,1fr) auto!important;
+  align-items:center!important;
+  gap:32px!important;
+  transform:none!important;
+  translate:none!important;
+  scale:1!important;
+  transition:none!important;
+  animation:none!important;
+}
+
+body.work-view .work-filter-v055__inner,
+body.work-view .work-filter-v055__inner > *,
+body.work-view .filters--v055,
+body.work-view .filters--v055 .filter-button{
+  transform:none!important;
+  translate:none!important;
+  transition:none!important;
+  animation:none!important;
+}
+
+body.work-view .filters--v055{
+  margin:0!important;
+  flex-wrap:nowrap!important;
+  justify-content:flex-end!important;
+  overflow:visible!important;
+}
+
+body.work-view .filters--v055 .filter-button:hover,
+body.work-view .filters--v055 .filter-button:focus-visible,
+body.work-view .filters--v055 .filter-button.active{
+  transform:none!important;
+  translate:none!important;
+}
+
+/* Reserve the fixed bar's space so the opening title is never covered. */
+body.work-view .work-hero-v057{
+  padding-top:max(clamp(126px,9vw,170px),calc(var(--work-filter-top) + var(--work-filter-height) + 24px))!important;
+}
+
+body.work-view #work-cases{
+  scroll-margin-top:calc(var(--work-filter-top) + var(--work-filter-height));
+}
+
+@media(max-width:1120px){
+  body.work-view{
+    --work-filter-top:86px;
+    --work-filter-height:70px;
+  }
+  body.work-view .work-filter-v055__inner{
+    grid-template-columns:1fr auto!important;
+    gap:20px!important;
+  }
+  body.work-view .work-filter-v055__inner>div:first-child p{display:none!important}
+}
+
+@media(max-width:760px){
+  body.work-view{
+    --work-filter-top:74px;
+    --work-filter-height:58px;
+  }
+  body.work-view .work-filter-v055{
+    padding:7px 0!important;
+  }
+  body.work-view .work-filter-v055__inner{
+    grid-template-columns:1fr!important;
+    gap:0!important;
+  }
+  body.work-view .work-filter-v055__inner>div:first-child{display:none!important}
+  body.work-view .filters--v055{
+    width:100%!important;
+    display:grid!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    gap:5px!important;
+  }
+  body.work-view .filters--v055 .filter-button{
+    min-width:0!important;
+    padding:8px 4px!important;
+    font-size:8px!important;
+    letter-spacing:.035em!important;
+    white-space:nowrap!important;
+  }
+  body.work-view .work-hero-v057{
+    padding-top:calc(var(--work-filter-top) + var(--work-filter-height) + 24px)!important;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  body.work-view .work-filter-v055,
+  body.work-view .work-filter-v055 *{transition:none!important;animation:none!important}
+}

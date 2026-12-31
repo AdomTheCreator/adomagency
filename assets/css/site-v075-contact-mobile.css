@@ -1,0 +1,353 @@
+/* ADOM AGENCY v0.7.6 Alpha — pagina Contatti, layout mobile dedicato.
+   Tutte le regole sono isolate alla pagina e non alterano la versione desktop. */
+
+@media (max-width: 760px) {
+  body.page-contact {
+    overflow-x: hidden;
+  }
+
+  body.page-contact .contact-hero {
+    min-height: 0;
+    padding: 108px 0 48px;
+    display: block;
+  }
+
+  body.page-contact .contact-hero__meta {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+
+  body.page-contact .contact-hero__meta > span {
+    font-size: 9px;
+    line-height: 1.2;
+  }
+
+  body.page-contact .contact-hero__meta p {
+    width: 100%;
+    max-width: 330px;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.42;
+  }
+
+  body.page-contact .contact-hero__title {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    margin-top: clamp(62px, 18vw, 92px);
+  }
+
+  body.page-contact .contact-hero h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    font-size: clamp(52px, 16.8vw, 72px) !important;
+    line-height: .84 !important;
+    letter-spacing: -.062em !important;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  body.page-contact .contact-hero h1 em {
+    display: block;
+    max-width: 100%;
+  }
+
+  body.page-contact .contact-orbit {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 84px;
+    height: 84px;
+    justify-self: end;
+    transform: none !important;
+  }
+
+  body.page-contact .contact-orbit i {
+    position: static;
+    font-size: 23px;
+  }
+
+  body.page-contact .contact-main {
+    padding: 76px 0 84px;
+  }
+
+  body.page-contact .contact-main__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 64px;
+  }
+
+  body.page-contact .contact-aside {
+    position: static;
+    top: auto;
+    min-width: 0;
+  }
+
+  body.page-contact .contact-aside .section-number {
+    display: block;
+    margin-bottom: 26px;
+  }
+
+  body.page-contact .contact-aside h2 {
+    max-width: 330px;
+    margin: 0 0 22px;
+    font-size: clamp(43px, 12.8vw, 58px) !important;
+    line-height: .92 !important;
+    letter-spacing: -.052em !important;
+  }
+
+  body.page-contact .contact-aside > p {
+    max-width: 330px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  body.page-contact .contact-direct {
+    min-width: 0;
+    margin: 42px 0 34px;
+    gap: 9px;
+  }
+
+  body.page-contact .contact-direct a {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding-bottom: 9px;
+    font-size: clamp(17px, 5.1vw, 21px);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  body.page-contact .availability {
+    align-items: flex-start;
+    gap: 14px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(17, 17, 15, .28);
+  }
+
+  body.page-contact .availability i {
+    flex: 0 0 auto;
+    margin-top: 5px;
+  }
+
+  body.page-contact .availability p {
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  body.page-contact .project-form {
+    min-width: 0;
+    width: 100%;
+  }
+
+  body.page-contact .form-row {
+    min-width: 0;
+    gap: 10px;
+    padding: 24px 0;
+  }
+
+  body.page-contact .form-row label,
+  body.page-contact .form-row--services legend {
+    font-size: 9px;
+    line-height: 1.35;
+  }
+
+  body.page-contact .form-row input,
+  body.page-contact .form-row select,
+  body.page-contact .form-row textarea {
+    min-width: 0;
+    max-width: 100%;
+    padding: 5px 0 3px;
+    font-size: clamp(21px, 6.4vw, 27px);
+    line-height: 1.16;
+    letter-spacing: -.025em;
+  }
+
+  body.page-contact .form-row input::placeholder,
+  body.page-contact .form-row textarea::placeholder {
+    color: rgba(17, 17, 15, .46);
+    opacity: 1;
+  }
+
+  body.page-contact .form-row--split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 0;
+  }
+
+  body.page-contact .form-row--split > div {
+    min-width: 0;
+    gap: 10px;
+    padding: 24px 0;
+  }
+
+  body.page-contact .form-row--split > div + div {
+    border-top: 1px solid rgba(17, 17, 15, .28);
+  }
+
+  body.page-contact .form-row--services {
+    width: 100%;
+    padding: 0 0 24px;
+  }
+
+  body.page-contact .form-row--services legend {
+    box-sizing: border-box;
+    padding: 24px 0 17px;
+    border-top: 0;
+  }
+
+  body.page-contact .service-options {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: hidden;
+  }
+
+  body.page-contact .service-option,
+  body.page-contact .service-option__body {
+    min-width: 0;
+    width: 100%;
+  }
+
+  body.page-contact .service-option__body {
+    min-height: 76px;
+    padding: 14px 14px 15px;
+    grid-template-columns: 28px minmax(0, 1fr) 28px;
+    gap: 10px;
+    align-items: center;
+  }
+
+  body.page-contact .service-option small {
+    align-self: center;
+    font-size: 8px;
+  }
+
+  body.page-contact .service-option strong {
+    min-width: 0;
+    font-size: clamp(16px, 4.8vw, 19px);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  body.page-contact .service-option i {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+  }
+
+  body.page-contact .form-row textarea {
+    min-height: 140px;
+    resize: vertical;
+  }
+
+  body.page-contact .form-row--privacy {
+    padding: 22px 0;
+  }
+
+  body.page-contact .privacy-check {
+    display: grid !important;
+    grid-template-columns: 20px minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+  }
+
+  body.page-contact .privacy-check input {
+    width: 18px !important;
+    height: 18px !important;
+    min-width: 18px;
+    margin: 1px 0 0;
+  }
+
+  body.page-contact .submit-project {
+    min-height: 64px;
+    margin-top: 28px;
+    padding: 19px 18px;
+    align-items: center;
+    font-size: 10px;
+  }
+
+  body.page-contact .submit-project i {
+    font-size: 21px;
+  }
+
+  body.page-contact .form-feedback {
+    margin: 14px 0 0;
+    padding: 14px;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  body.page-contact .contact-after {
+    padding: 80px 0 72px;
+  }
+
+  body.page-contact .contact-after__head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 27px;
+    margin-bottom: 48px;
+  }
+
+  body.page-contact .contact-after h2 {
+    max-width: 100%;
+    font-size: clamp(48px, 14.6vw, 64px) !important;
+    line-height: .9 !important;
+    letter-spacing: -.055em !important;
+  }
+
+  body.page-contact .contact-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body.page-contact .contact-steps article {
+    min-height: 0;
+    padding: 28px 0 32px;
+    border-right: 0;
+  }
+
+  body.page-contact .contact-steps h3 {
+    margin: 30px 0 13px;
+    font-size: clamp(35px, 10vw, 44px);
+    line-height: .95;
+  }
+
+  body.page-contact .contact-steps p {
+    max-width: 315px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 360px) {
+  body.page-contact .contact-hero {
+    padding-top: 102px;
+  }
+
+  body.page-contact .contact-hero h1 {
+    font-size: clamp(49px, 16.4vw, 59px) !important;
+  }
+
+  body.page-contact .contact-orbit {
+    width: 76px;
+    height: 76px;
+  }
+
+  body.page-contact .contact-aside h2 {
+    font-size: clamp(40px, 12.5vw, 47px) !important;
+  }
+
+  body.page-contact .service-option__body {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  body.page-contact .contact-after h2 {
+    font-size: clamp(44px, 14.2vw, 52px) !important;
+  }
+}

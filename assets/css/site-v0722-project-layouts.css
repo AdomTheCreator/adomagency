@@ -1,0 +1,288 @@
+/* Adom Agency v0.7.22 Alpha — six distinct case-study layouts */
+
+/* ---------- shared safeguards ---------- */
+.project-case-view .case-shell{position:relative}
+.project-case-view .case-hero{position:relative;overflow:hidden}
+.project-case-view .case-screen-large img,.project-case-view .case-browser img{display:block;width:100%}
+.project-case-view .case-button{white-space:nowrap}
+
+/* =========================================================
+   PIZZA DA ANDREA — local editorial / menu-led
+   ========================================================= */
+.case-project--pizza{--pizza-red:#b83b27;--pizza-cream:#f4eee4;--pizza-ink:#1c1a16}
+.case-project--pizza .case-hero{background:var(--pizza-cream);color:var(--pizza-ink);align-items:center;padding-top:150px}
+.case-project--pizza .case-hero:before{content:"";position:absolute;inset:0 auto 0 0;width:clamp(12px,2vw,34px);background:var(--pizza-red)}
+.case-project--pizza .case-hero__top{border-color:rgba(28,26,22,.25)}
+.case-project--pizza .case-hero__title{grid-template-columns:minmax(0,1.1fr) minmax(300px,.42fr);align-items:center}
+.case-project--pizza .case-hero h1{font-family:var(--serif);font-weight:400;max-width:7ch;font-size:clamp(92px,11vw,188px);line-height:.78;letter-spacing:-.055em}
+.case-project--pizza .case-hero h1 span{color:var(--pizza-red);font-style:normal}
+.case-project--pizza .case-hero__intro{padding:28px;border:1px solid rgba(28,26,22,.22);background:rgba(255,255,255,.46)}
+.case-project--pizza .case-hero__facts{gap:12px;border:0}
+.case-project--pizza .case-hero__facts article,.case-project--pizza .case-hero__facts article+article{min-height:100px;padding:18px;border:1px solid rgba(28,26,22,.18);border-right:1px solid rgba(28,26,22,.18);background:#fff8}
+.case-project--pizza .case-intro{background:#fffaf3}
+.case-project--pizza .case-intro__head{grid-template-columns:.22fr 1fr}
+.case-project--pizza .case-intro h2{font-family:var(--serif);font-weight:400;max-width:13ch;line-height:.86}
+.case-project--pizza .case-intro__grid{padding-left:calc(22% + 5vw);gap:18px}
+.case-project--pizza .case-intro__grid article{padding:24px;border:1px solid rgba(28,26,22,.17);background:var(--pizza-cream)}
+.case-project--pizza .case-cover{background:var(--pizza-red);padding-block:95px}
+.case-project--pizza .case-browser{transform:rotate(-.7deg);border-radius:8px;background:#251f1b;box-shadow:18px 28px 0 rgba(28,26,22,.18)}
+.case-project--pizza .case-browser figure{border-radius:2px}
+.case-project--pizza .case-capabilities{background:var(--pizza-cream);color:var(--pizza-ink)}
+.case-project--pizza .case-capabilities__head{grid-template-columns:.22fr 1fr}
+.case-project--pizza .case-capabilities__grid{display:block;border-top:1px solid var(--pizza-ink)}
+.case-project--pizza .case-capabilities article,.case-project--pizza .case-capabilities article+article{min-height:0;padding:28px 0;border:0;border-bottom:1px solid rgba(28,26,22,.25);display:grid;grid-template-columns:110px .42fr 1fr;align-items:center;gap:28px}
+.case-project--pizza .case-capabilities article>span{font-family:var(--serif);font-size:54px;color:var(--pizza-red)}
+.case-project--pizza .case-capabilities h3{margin:0;color:var(--pizza-ink)}
+.case-project--pizza .case-capabilities p{color:rgba(28,26,22,.66)}
+.case-project--pizza .case-screen-section{background:#211d19;color:var(--pizza-cream)}
+.case-project--pizza .case-screen-section__head p{color:rgba(244,238,228,.68)}
+.case-project--pizza .case-screen-large{border-radius:4px;background:#0f0e0c;padding:10px;box-shadow:none}
+.case-project--pizza .case-screen-section--admin{background:var(--pizza-cream);color:var(--pizza-ink)}
+.case-project--pizza .case-screen-section--admin .case-admin-layout{grid-template-columns:minmax(0,1.1fr) minmax(300px,.48fr)}
+.case-project--pizza .case-screen-section--admin .case-screen-large{order:-1}
+.case-project--pizza .case-admin-points{grid-template-columns:1fr 1fr}
+.case-project--pizza .case-admin-points article{border-radius:0;background:#fff7}
+.case-project--pizza .case-mobile{background:var(--pizza-red);color:var(--pizza-cream)}
+.case-project--pizza .case-phone{border-radius:28px;background:#201c18;border-color:#201c18}
+.case-project--pizza .case-tech{background:#fffaf3}
+.case-project--pizza .case-tech__grid{grid-template-columns:repeat(2,1fr);gap:12px;border:0}
+.case-project--pizza .case-tech article,.case-project--pizza .case-tech article+article{min-height:190px;padding:22px;border:1px solid rgba(28,26,22,.18);background:var(--pizza-cream)}
+.case-project--pizza .case-final{background:var(--pizza-red);color:var(--pizza-cream)}
+
+/* =========================================================
+   BARCHESSA DA RIO — immersive hospitality
+   ========================================================= */
+.barchessa-case-view .case-hero{background:var(--bdr-cream);color:var(--bdr-green);align-items:center}
+.barchessa-case-view .case-hero__top{border-color:rgba(38,58,50,.28)}
+.barchessa-case-view .case-hero__title{grid-template-columns:minmax(0,.72fr) minmax(320px,.34fr);gap:10vw}
+.barchessa-case-view .case-hero h1{font-family:var(--serif);font-weight:400;line-height:.84;letter-spacing:-.055em}
+.barchessa-case-view .case-hero h1 span{font-style:italic;color:var(--bdr-clay)}
+.barchessa-case-view .case-hero__intro{padding-left:24px;border-left:1px solid var(--bdr-green)}
+.barchessa-case-view .case-hero__facts{border-color:rgba(38,58,50,.28)}
+.barchessa-case-view .case-intro{background:#f7f2e8}
+.barchessa-case-view .case-intro__head{grid-template-columns:.18fr 1fr}
+.barchessa-case-view .case-intro h2{font-family:var(--serif);font-weight:400;max-width:14ch;line-height:.9}
+.barchessa-case-view .case-intro__grid{padding-left:calc(18% + 5vw)}
+.barchessa-case-view .bdr-live-cover{padding-block:55px 130px}
+.barchessa-case-view .case-browser--live{border-radius:0;padding:0;border:0;background:transparent;box-shadow:none}
+.barchessa-case-view .case-browser--live .case-browser__bar{background:#151714;border-radius:18px 18px 0 0;padding-inline:20px}
+.barchessa-case-view .case-browser--live .case-live-frame{border-radius:0 0 18px 18px}
+.barchessa-case-view .case-capabilities{background:#aab6a4;color:#1e3029}
+.barchessa-case-view .case-capabilities__grid{gap:15px;border:0}
+.barchessa-case-view .case-capabilities article,.barchessa-case-view .case-capabilities article+article{padding:28px;min-height:300px;border:1px solid rgba(30,48,41,.24);background:rgba(238,232,220,.35)}
+.barchessa-case-view .case-capabilities article>span{color:var(--bdr-clay)}
+.barchessa-case-view .case-capabilities p{color:rgba(30,48,41,.68)}
+.barchessa-case-view .bdr-room-section{background:#f6f0e5}
+.barchessa-case-view .bdr-room-section .case-admin-copy{position:sticky;top:120px}
+.barchessa-case-view .bdr-accommodation-section{background:#d6cebf}
+.barchessa-case-view .case-tech__grid{grid-template-columns:repeat(2,1fr);gap:1px;border:1px solid rgba(38,58,50,.2);background:rgba(38,58,50,.2)}
+.barchessa-case-view .case-tech article,.barchessa-case-view .case-tech article+article{padding:30px;min-height:190px;border:0;background:var(--bdr-cream)}
+
+/* =========================================================
+   VILLA DA RIO — ceremony / photographic editorial
+   ========================================================= */
+.case-project--villa{--villa-green:#1d2d27;--villa-cream:#f5f0e8;--villa-sage:#cbd4c3}
+.case-project--villa .case-hero{background:var(--villa-green);color:var(--villa-cream);align-items:center;text-align:center}
+.case-project--villa .case-hero__top{border-color:rgba(245,240,232,.28)}
+.case-project--villa .case-hero__title{display:flex;flex-direction:column;align-items:center;gap:38px;padding-block:72px 48px}
+.case-project--villa .case-hero h1{font-family:var(--serif);font-weight:400;max-width:9ch;font-size:clamp(96px,11vw,182px);line-height:.82}
+.case-project--villa .case-hero h1 span{display:inline;color:#d5c7ae;font-style:italic}
+.case-project--villa .case-hero__intro{max-width:660px;padding:0;text-align:center}
+.case-project--villa .case-hero__intro p{margin-inline:auto}
+.case-project--villa .case-actions{justify-content:center}
+.case-project--villa .case-hero__facts{border:0;gap:12px}
+.case-project--villa .case-hero__facts article,.case-project--villa .case-hero__facts article+article{padding:20px;border:1px solid rgba(245,240,232,.24);border-right:1px solid rgba(245,240,232,.24)}
+.case-project--villa .case-cover{background:var(--villa-cream);color:var(--villa-green);padding-block:90px}
+.case-project--villa .case-cover__meta{color:rgba(29,45,39,.65)}
+.case-project--villa .case-browser{padding:0;background:transparent;border:0;border-radius:0;box-shadow:none}
+.case-project--villa .case-browser__bar{display:none}
+.case-project--villa .case-browser figure{border-radius:0;border:1px solid rgba(29,45,39,.24);padding:14px;background:#fff}
+.case-project--villa .case-intro{background:#ebe4d9}
+.case-project--villa .case-intro__head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px}
+.case-project--villa .case-intro h2{font-family:var(--serif);font-weight:400;max-width:12ch;line-height:.9}
+.case-project--villa .case-intro__grid{padding-left:0;max-width:1020px;margin-inline:auto}
+.case-project--villa .case-intro__grid article{padding:30px;border-top:0;border-left:1px solid var(--villa-green)}
+.case-project--villa .case-mobile{background:var(--villa-green);color:var(--villa-cream)}
+.case-project--villa .case-mobile__head{display:grid;grid-template-columns:1fr .45fr}
+.case-project--villa .case-phone{background:#e9e1d5;border-color:#d8cdbd;box-shadow:none}
+.case-project--villa .case-capabilities{background:var(--villa-sage);color:var(--villa-green)}
+.case-project--villa .case-capabilities__grid{gap:18px;border:0}
+.case-project--villa .case-capabilities article,.case-project--villa .case-capabilities article+article{padding:32px;min-height:360px;border:0;background:var(--villa-cream);border-radius:50% 50% 18px 18px / 22% 22% 18px 18%}
+.case-project--villa .case-capabilities article>span{color:#8d6547}
+.case-project--villa .case-capabilities p{color:rgba(29,45,39,.65)}
+.case-project--villa .case-screen-section{background:#f6f1e9}
+.case-project--villa .case-screen-section__head{display:flex;align-items:end;justify-content:space-between}
+.case-project--villa .case-screen-large{max-width:1180px;margin-inline:auto;padding:0;border-radius:0;background:transparent;box-shadow:0 30px 70px rgba(29,45,39,.16)}
+.case-project--villa .case-screen-large img{border-radius:0}
+.case-project--villa .case-screen-section--admin{background:#d8d0c4}
+.case-project--villa .case-screen-section--admin .case-admin-layout{grid-template-columns:minmax(320px,.38fr) minmax(0,1fr);align-items:center}
+.case-project--villa .case-admin-copy{padding:42px;background:var(--villa-green);color:var(--villa-cream)}
+.case-project--villa .case-admin-copy p{color:rgba(245,240,232,.7)}
+.case-project--villa .case-admin-points article{background:transparent;border-color:rgba(245,240,232,.25)}
+.case-project--villa .case-tech{background:var(--villa-cream)}
+.case-project--villa .case-tech__grid{grid-template-columns:repeat(2,1fr);gap:18px;border:0}
+.case-project--villa .case-tech article,.case-project--villa .case-tech article+article{padding:28px;min-height:180px;border:1px solid rgba(29,45,39,.2);background:#fff8}
+.case-project--villa .case-final{background:var(--villa-green)}
+
+/* =========================================================
+   LE CRI — travel magazine / collage
+   ========================================================= */
+.case-project--lecri{--lecri-orange:#ff8725;--lecri-black:#0d0d0c;--lecri-paper:#f1ede5}
+.case-project--lecri .case-hero{background:var(--lecri-black);color:var(--lecri-paper);align-items:center}
+.case-project--lecri .case-hero:after{content:"";position:absolute;right:-12vw;top:14%;width:38vw;aspect-ratio:1;border:1px solid rgba(255,135,37,.35);border-radius:50%}
+.case-project--lecri .case-hero__top{border-color:rgba(241,237,229,.24)}
+.case-project--lecri .case-hero__title{grid-template-columns:minmax(0,.7fr) minmax(330px,.38fr);gap:10vw;position:relative;z-index:1}
+.case-project--lecri .case-hero h1{font-family:var(--serif);font-weight:400;max-width:6ch;font-size:clamp(110px,14vw,230px);line-height:.74;color:var(--lecri-paper)}
+.case-project--lecri .case-hero h1 span{display:inline;color:var(--lecri-orange);font-style:normal}
+.case-project--lecri .case-hero__intro{border-top:1px solid var(--lecri-orange);padding-top:28px}
+.case-project--lecri .case-button{border-color:var(--lecri-paper)}
+.case-project--lecri .case-hero__facts{border-color:rgba(241,237,229,.25)}
+.case-project--lecri .case-cover{background:var(--lecri-orange);padding-block:110px}
+.case-project--lecri .case-browser{padding:0;border:0;border-radius:0;background:transparent;box-shadow:26px 28px 0 rgba(13,13,12,.18);transform:rotate(1deg)}
+.case-project--lecri .case-browser__bar{display:none}
+.case-project--lecri .case-browser figure{border-radius:0}
+.case-project--lecri .case-intro{background:var(--lecri-paper)}
+.case-project--lecri .case-intro h2{font-family:var(--serif);font-weight:400;line-height:.88}
+.case-project--lecri .case-screen-section{background:var(--lecri-black);color:var(--lecri-paper)}
+.case-project--lecri .case-screen-section__head p{color:rgba(241,237,229,.66)}
+.case-project--lecri .case-screen-large{padding:0;border-radius:0;background:transparent;box-shadow:none;transform:translateX(4vw)}
+.case-project--lecri .case-capabilities{background:var(--lecri-orange);color:var(--lecri-black)}
+.case-project--lecri .case-capabilities__grid{gap:16px;border:0}
+.case-project--lecri .case-capabilities article,.case-project--lecri .case-capabilities article+article{min-height:360px;padding:30px;border:1px solid rgba(13,13,12,.35);background:var(--lecri-paper);transform:rotate(var(--ticket-rotate,0deg))}
+.case-project--lecri .case-capabilities article:nth-child(1){--ticket-rotate:-1deg}.case-project--lecri .case-capabilities article:nth-child(2){--ticket-rotate:1deg}.case-project--lecri .case-capabilities article:nth-child(3){--ticket-rotate:-.5deg}
+.case-project--lecri .case-capabilities article>span{color:var(--lecri-orange);font-size:18px}
+.case-project--lecri .case-capabilities p{color:rgba(13,13,12,.65)}
+.case-project--lecri .case-mobile{background:var(--lecri-black);color:var(--lecri-paper)}
+.case-project--lecri .case-phones{justify-content:end}
+.case-project--lecri .case-phone:first-child{transform:translateY(60px) rotate(-2deg)}
+.case-project--lecri .case-phone:last-child{transform:rotate(2deg)}
+.case-project--lecri .case-screen-section--admin{background:var(--lecri-orange);color:var(--lecri-black)}
+.case-project--lecri .case-screen-section--admin .case-admin-layout{grid-template-columns:minmax(0,1fr) minmax(320px,.42fr)}
+.case-project--lecri .case-screen-section--admin .case-screen-large{order:-1;transform:rotate(-1deg)}
+.case-project--lecri .case-admin-points article{border-radius:0;background:var(--lecri-paper)}
+.case-project--lecri .case-tech{background:var(--lecri-paper)}
+.case-project--lecri .case-tech__grid{border-top:3px solid var(--lecri-black)}
+.case-project--lecri .case-final{background:var(--lecri-black)}
+
+/* =========================================================
+   FACA — technical modular / industrial grid
+   ========================================================= */
+.case-project--faca{--faca-blue:#d4e7ed;--faca-deep:#1c5262;--faca-white:#f8faf9}
+.case-project--faca .case-hero{background-color:var(--faca-blue);background-image:linear-gradient(rgba(28,82,98,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(28,82,98,.08) 1px,transparent 1px);background-size:42px 42px;color:#143f4c;align-items:center}
+.case-project--faca .case-hero__top{border-color:rgba(20,63,76,.3)}
+.case-project--faca .case-hero__title{grid-template-columns:minmax(0,.72fr) minmax(360px,.36fr);align-items:start}
+.case-project--faca .case-hero h1{max-width:8ch;font-size:clamp(92px,10vw,168px);line-height:.82;text-transform:uppercase;letter-spacing:-.065em}
+.case-project--faca .case-hero h1 span{font-family:inherit;font-style:normal;color:var(--faca-deep)}
+.case-project--faca .case-hero__intro{padding:28px;background:var(--faca-white);border:1px solid rgba(20,63,76,.25)}
+.case-project--faca .case-hero__facts{gap:1px;border:1px solid rgba(20,63,76,.25);background:rgba(20,63,76,.25)}
+.case-project--faca .case-hero__facts article,.case-project--faca .case-hero__facts article+article{padding:20px;border:0;background:var(--faca-white)}
+.case-project--faca .case-intro{background:var(--faca-white)}
+.case-project--faca .case-intro__head{grid-template-columns:.18fr 1fr;border-bottom:1px solid rgba(20,63,76,.25)}
+.case-project--faca .case-intro h2{max-width:14ch;line-height:.88;color:#143f4c}
+.case-project--faca .case-intro__grid{padding-left:0;grid-template-columns:.35fr .65fr;margin-top:45px}
+.case-project--faca .case-intro__grid article{padding:25px;border:1px solid rgba(20,63,76,.2)}
+.case-project--faca .case-capabilities{background:var(--faca-deep)}
+.case-project--faca .case-capabilities__grid{gap:1px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.18)}
+.case-project--faca .case-capabilities article,.case-project--faca .case-capabilities article+article{min-height:330px;padding:30px;border:0;background:#1c5262}
+.case-project--faca .case-capabilities article>span{color:#b9e8f4}
+.case-project--faca .case-cover{background:#edf4f5;color:#143f4c;padding-block:80px}
+.case-project--faca .case-cover__meta{color:rgba(20,63,76,.65)}
+.case-project--faca .case-browser{border-radius:0;background:#103b47;padding:8px;box-shadow:18px 18px 0 rgba(28,82,98,.15)}
+.case-project--faca .case-browser figure{border-radius:0}
+.case-project--faca .case-screen-section{background:var(--faca-blue)}
+.case-project--faca .case-screen-section__head{grid-template-columns:.22fr .78fr;border-bottom:1px solid rgba(20,63,76,.25);padding-bottom:30px}
+.case-project--faca .case-screen-large{border-radius:0;background:var(--faca-deep);padding:7px;box-shadow:none}
+.case-project--faca .case-screen-large img{border-radius:0}
+.case-project--faca .case-screen-section--admin{background:var(--faca-white)}
+.case-project--faca .case-screen-section--admin .case-admin-layout{grid-template-columns:minmax(0,1fr) minmax(300px,.42fr)}
+.case-project--faca .case-screen-section--admin .case-screen-large{order:-1}
+.case-project--faca .case-admin-copy{border-left:4px solid var(--faca-deep);padding-left:28px}
+.case-project--faca .case-admin-points{grid-template-columns:1fr}
+.case-project--faca .case-admin-points article{border-radius:0;background:var(--faca-blue)}
+.case-project--faca .case-tech{background:#eef5f6}
+.case-project--faca .case-tech__grid{gap:1px;border:1px solid rgba(20,63,76,.22);background:rgba(20,63,76,.22)}
+.case-project--faca .case-tech article,.case-project--faca .case-tech article+article{padding:28px;border:0;background:var(--faca-white)}
+.case-project--faca .case-mobile{background:var(--faca-deep);color:var(--faca-white)}
+.case-project--faca .case-phone{border-radius:12px;background:#0f3540;border-color:#75a8b7}
+.case-project--faca .case-phone figure{border-radius:5px}
+.case-project--faca .case-final{background:#123d49}
+
+/* =========================================================
+   CALDE NANNE — soft retail / product ecosystem
+   ========================================================= */
+.case-project--calde{--calde-cream:#f3eadc;--calde-sand:#dfc6a0;--calde-brown:#28221d;--calde-blush:#ead6c7}
+.case-project--calde .case-hero{background:var(--calde-cream);color:var(--calde-brown);align-items:center;overflow:hidden}
+.case-project--calde .case-hero:before,.case-project--calde .case-hero:after{content:"";position:absolute;border-radius:50%;filter:blur(0)}
+.case-project--calde .case-hero:before{width:46vw;aspect-ratio:1;right:-12vw;top:-8vw;background:rgba(223,198,160,.52)}
+.case-project--calde .case-hero:after{width:25vw;aspect-ratio:1;left:-8vw;bottom:-12vw;border:1px solid rgba(40,34,29,.18)}
+.case-project--calde .case-hero__top,.case-project--calde .case-hero__title,.case-project--calde .case-hero__facts{position:relative;z-index:1}
+.case-project--calde .case-hero__title{grid-template-columns:minmax(0,.88fr) minmax(330px,.4fr);align-items:center}
+.case-project--calde .case-hero h1{font-family:var(--serif);font-weight:400;max-width:8ch;font-size:clamp(82px,9vw,154px);line-height:.84;letter-spacing:-.05em}
+.case-project--calde .case-hero h1 span{color:#917151;font-style:italic}
+.case-project--calde .case-hero__intro{padding:30px;border-radius:34px;background:rgba(255,255,255,.58);box-shadow:0 18px 60px rgba(40,34,29,.08)}
+.case-project--calde .case-hero__facts{gap:12px;border:0}
+.case-project--calde .case-hero__facts article,.case-project--calde .case-hero__facts article+article{padding:20px;border:0;border-radius:18px;background:#fff8}
+.case-project--calde .case-intro{background:#fffaf3}
+.case-project--calde .case-intro h2{font-family:var(--serif);font-weight:400;line-height:.9}
+.case-project--calde .case-intro__grid{gap:18px}
+.case-project--calde .case-intro__grid article{padding:28px;border:0;border-radius:26px;background:var(--calde-cream)}
+.case-project--calde .case-cover{background:var(--calde-brown);padding-block:100px}
+.case-project--calde .case-browser{padding:12px;border-radius:38px;background:#171310;box-shadow:0 30px 80px rgba(0,0,0,.28)}
+.case-project--calde .case-browser figure{border-radius:26px}
+.case-project--calde .case-capabilities{background:var(--calde-sand);color:var(--calde-brown)}
+.case-project--calde .case-capabilities__grid{gap:18px;border:0}
+.case-project--calde .case-capabilities article,.case-project--calde .case-capabilities article+article{padding:30px;min-height:330px;border:0;border-radius:32px;background:var(--calde-cream)}
+.case-project--calde .case-capabilities article>span{color:#9d7650}
+.case-project--calde .case-capabilities p{color:rgba(40,34,29,.65)}
+.case-project--calde .case-screen-section{background:var(--calde-blush)}
+.case-project--calde .case-screen-large{padding:14px;border-radius:44px;background:#fff8;box-shadow:0 30px 70px rgba(40,34,29,.12)}
+.case-project--calde .case-screen-large img{border-radius:32px}
+.case-project--calde .case-mobile{background:var(--calde-cream);color:var(--calde-brown)}
+.case-project--calde .case-phone{background:#c9a982;border-color:#c9a982;box-shadow:0 24px 50px rgba(40,34,29,.12)}
+.case-project--calde .case-screen-section--admin{background:var(--calde-brown);color:var(--calde-cream)}
+.case-project--calde .case-admin-copy p{color:rgba(243,234,220,.68)}
+.case-project--calde .case-admin-points article{background:rgba(243,234,220,.08);border-color:rgba(243,234,220,.2)}
+.case-project--calde .case-tech{background:#fffaf3}
+.case-project--calde .case-tech__grid{grid-template-columns:repeat(2,1fr);gap:16px;border:0}
+.case-project--calde .case-tech article,.case-project--calde .case-tech article+article{padding:28px;min-height:180px;border:0;border-radius:26px;background:var(--calde-cream)}
+.case-project--calde .case-final{background:var(--calde-brown)}
+
+/* ---------- responsive distinctions ---------- */
+@media(max-width:1050px){
+  .case-project--pizza .case-hero__title,.case-project--lecri .case-hero__title,.case-project--faca .case-hero__title,.case-project--calde .case-hero__title{grid-template-columns:1fr}
+  .case-project--pizza .case-screen-section--admin .case-admin-layout,.case-project--lecri .case-screen-section--admin .case-admin-layout,.case-project--faca .case-screen-section--admin .case-admin-layout{grid-template-columns:1fr}
+  .case-project--pizza .case-screen-section--admin .case-screen-large,.case-project--lecri .case-screen-section--admin .case-screen-large,.case-project--faca .case-screen-section--admin .case-screen-large{order:initial}
+  .case-project--villa .case-mobile__head{grid-template-columns:1fr}
+  .barchessa-case-view .bdr-room-section .case-admin-copy{position:static}
+}
+
+@media(max-width:760px){
+  .project-case-view .case-hero{padding-top:108px}
+  .case-project--pizza .case-hero:before{width:7px}
+  .case-project--pizza .case-hero h1,.case-project--villa .case-hero h1,.case-project--lecri .case-hero h1,.case-project--faca .case-hero h1,.case-project--calde .case-hero h1{font-size:clamp(54px,16vw,78px);line-height:.87}
+  .case-project--pizza .case-hero__intro,.case-project--faca .case-hero__intro,.case-project--calde .case-hero__intro{padding:20px}
+  .case-project--pizza .case-capabilities article,.case-project--pizza .case-capabilities article+article{grid-template-columns:56px 1fr;gap:15px}
+  .case-project--pizza .case-capabilities article>span{font-size:34px;grid-row:span 2}
+  .case-project--pizza .case-tech__grid,.case-project--villa .case-tech__grid,.case-project--calde .case-tech__grid{grid-template-columns:1fr}
+  .case-project--villa .case-hero__title{padding-block:42px 30px}
+  .case-project--villa .case-intro__grid article{padding:22px}
+  .case-project--villa .case-capabilities article,.case-project--villa .case-capabilities article+article{border-radius:28px;min-height:230px}
+  .case-project--villa .case-screen-section__head{display:grid}
+  .case-project--villa .case-admin-copy{padding:25px}
+  .case-project--lecri .case-hero:after{width:72vw;right:-36vw}
+  .case-project--lecri .case-cover{padding-block:70px}
+  .case-project--lecri .case-browser{box-shadow:12px 14px 0 rgba(13,13,12,.18)}
+  .case-project--lecri .case-screen-large{transform:none}
+  .case-project--lecri .case-capabilities article,.case-project--lecri .case-capabilities article+article{transform:none;min-height:230px}
+  .case-project--lecri .case-phone:first-child,.case-project--lecri .case-phone:last-child{transform:none}
+  .case-project--faca .case-hero{background-size:24px 24px}
+  .case-project--faca .case-intro__grid{grid-template-columns:1fr}
+  .case-project--calde .case-hero:before{width:85vw;right:-40vw}
+  .case-project--calde .case-browser{border-radius:18px;padding:7px}
+  .case-project--calde .case-browser figure{border-radius:12px}
+  .case-project--calde .case-screen-large{border-radius:20px;padding:7px}
+  .case-project--calde .case-screen-large img{border-radius:14px}
+  .barchessa-case-view .case-hero__title{grid-template-columns:1fr;gap:32px}
+  .barchessa-case-view .case-hero__intro{padding-left:18px}
+  .barchessa-case-view .case-capabilities article,.barchessa-case-view .case-capabilities article+article{min-height:220px}
+}
