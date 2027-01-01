@@ -75,7 +75,7 @@ qsa('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{qsa('[data-f
 qsa('[data-demo-notice]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();showToast('Contenuto dimostrativo: verrà collegato al progetto definitivo.')}));
 if(cursor&&matchMedia('(pointer:fine)').matches){document.addEventListener('mousemove',e=>{cursor.style.left=`${e.clientX}px`;cursor.style.top=`${e.clientY}px`});qsa('[data-cursor]').forEach(el=>{el.addEventListener('mouseenter',()=>{cursor.classList.add('visible');qs('span',cursor).textContent=el.dataset.cursor||'Apri'});el.addEventListener('mouseleave',()=>cursor.classList.remove('visible'))})}
 // Reliable page transitions and section navigation.
-const wipe=qs('.page-wipe');
+const wipe=matchMedia('(prefers-reduced-motion: reduce)').matches?null:qs('.page-wipe');
 let navigationLocked=false;
 const normalPath=path=>path.replace(/\/index\.html$/,'/').replace(/\/$/,'')||'/';
 const findHashTarget=hash=>{if(!hash)return null;try{return document.getElementById(decodeURIComponent(hash.slice(1)))}catch{return null}};
@@ -87,23 +87,23 @@ const releaseIncomingWipe=()=>{
   const finish=()=>{
     if(released)return;
     released=true;
-    const wait=Math.max(0,420-(performance.now()-started));
+    const wait=Math.max(0,60-(performance.now()-started));
     setTimeout(()=>{
       // Position the page while the transition still covers the screen.
       if(location.hash) scrollToHash(location.hash,'instant');
       else scrollTo({top:0,left:0,behavior:'auto'});
       onScroll();
       requestAnimationFrame(()=>requestAnimationFrame(()=>wipe.classList.add('is-ready')));
-      setTimeout(()=>wipe.classList.remove('is-entering','is-ready','is-leaving'),780);
+      setTimeout(()=>wipe.classList.remove('is-entering','is-ready','is-leaving'),520);
     },wait);
   };
   if(document.readyState==='complete')finish();
   else addEventListener('load',finish,{once:true});
-  // A failed external image must never leave the interface permanently covered.
-  setTimeout(finish,8000);
+  // A slow or failed image must never keep the page covered.
+  setTimeout(finish,1500);
 };
 releaseIncomingWipe();
-addEventListener('pageshow',e=>{if(e.persisted){navigationLocked=false;wipe?.classList.remove('is-leaving');releaseIncomingWipe()}});
+addEventListener('pageshow',e=>{if(e.persisted){navigationLocked=false;wipe?.classList.replace('is-leaving','is-entering');releaseIncomingWipe()}});
 
 const leaveFor=url=>{
   if(navigationLocked)return;
@@ -114,7 +114,7 @@ const leaveFor=url=>{
   wipe.classList.remove('is-entering','is-ready','active');
   void wipe.offsetWidth;
   wipe.classList.add('is-leaving');
-  setTimeout(()=>location.href=url.href,520);
+  setTimeout(()=>location.href=url.href,320);
 };
 
 qsa('a[href]').forEach(a=>a.addEventListener('click',e=>{

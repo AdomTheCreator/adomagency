@@ -2,23 +2,31 @@
 
 /* The transition is visible immediately on the destination page and is
    released only after window.load. The logo replaces the old ADOM word. */
+/* A lime band cut like the logo leg (2 across, 3 down) crosses left to right:
+   it covers the old page, then uncovers the new one. */
 .page-wipe{
+  --cut:67vh;
   display:grid;
   place-items:center;
-  transform:translateY(-101%);
+  left:calc(var(--cut) * -1);
+  right:auto;
+  width:calc(100vw + var(--cut) * 2);
+  clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% 100%,var(--cut) 100%);
+  transform:translateX(-100%);
   pointer-events:none;
-  overflow:hidden;
   animation:none!important;
-  transition:transform .72s cubic-bezier(.76,0,.24,1);
   will-change:transform;
 }
 .page-wipe.is-entering,
 .page-wipe.is-leaving{
-  transform:translateY(0);
+  transform:none;
   pointer-events:all;
 }
-.page-wipe.is-entering.is-ready{
-  transform:translateY(-101%);
+.page-wipe.is-leaving{transition:transform .32s cubic-bezier(.3,.7,.3,1)}
+.page-wipe.is-ready{
+  transform:translateX(100%);
+  pointer-events:none;
+  transition:transform .4s cubic-bezier(.6,0,.3,1);
 }
 .page-wipe__logo{
   display:block;
@@ -40,7 +48,7 @@ section[id], article[id], div[id]{
 }
 
 @media(prefers-reduced-motion:reduce){
-  .page-wipe{transition-duration:.01ms!important}
+  .page-wipe{display:none}
 }
 
 /* Contact form / Supabase v0.7.6 */
