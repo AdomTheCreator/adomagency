@@ -225,3 +225,41 @@ body .site-header:not(#_#_) .menu-toggle{min-height:44px;gap:12px;color:var(--pa
   body .menu-panel:not(#_#_) .menu-panel__crafts{display:grid;align-content:start;padding:18px 0 18px 33px;overflow:auto}
   body .menu-panel:not(#_#_) .menu-panel__crafts a{padding:clamp(6px,1.25dvh,12px) 0;font-size:clamp(18px,5.6vw,23px);font-weight:500;line-height:1.2}
 }
+
+/* Stacked chapters: each one stays while the next slides over it */
+.chapter-anchor{display:block}
+.service-chapters.is-stacked>.service-chapter{position:sticky;top:min(0px,calc(100svh - var(--chapter-height,0px)))}
+@media(max-width:760px){
+  body main:not(#_#_) .service-chapters.is-stacked>.service-chapter{padding-top:92px!important}
+}
+
+/* Service list: the active row stands out, the others step back */
+.service-line>*{transition:opacity .25s ease,transform .35s var(--ease)}
+@media(hover:hover){
+  .services-v050:has(.service-line:hover) .service-line:not(:hover)>*{opacity:.25}
+}
+.service-line.is-lit{background:var(--acid);box-shadow:-15px 0 0 var(--acid),15px 0 0 var(--acid)}
+.service-flyout,.service-flyout.visible{transform:none;box-shadow:none}
+.service-flyout{transition:opacity .2s ease}
+.service-flyout img{width:100%;height:100%;object-fit:cover}
+
+/* Closing mark */
+.site-footer{overflow:clip}
+.site-footer .brand--footer .brand-symbol{display:none}
+.site-footer::after{content:"";display:block;width:var(--container);aspect-ratio:1301/475;margin:clamp(28px,4vw,64px) auto 0;background:var(--acid);-webkit-mask:url("../img/adom-logo.svg") center/contain no-repeat;mask:url("../img/adom-logo.svg") center/contain no-repeat}
+@media(prefers-reduced-motion:no-preference){
+  @supports(animation-timeline:view()){
+    .site-footer::after{animation:mark-rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+    @keyframes mark-rise{from{transform:translateY(55%)}}
+  }
+}
+@media(min-width:761px){
+  body main:not(#_#_) .service-chapters.is-stacked>.service-chapter{padding-top:max(var(--sec,120px),112px)!important}
+}
+@media(max-width:760px){
+  .site-footer:not(#_#_) .brand--footer{display:none}
+  .site-footer:not(#_#_) .footer-bottom{display:flex!important;justify-content:space-between;align-items:center}
+}
+
+/* site.js already scrolls smoothly; the native one raced it and overshot on arrival */
+html{scroll-behavior:auto!important}

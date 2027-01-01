@@ -47,7 +47,30 @@ addEventListener('keydown',e=>{
 });
 const observer='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');observer.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -5%'}):null;qsa('.reveal').forEach((el,i)=>{el.style.transitionDelay=`${Math.min(i%4,3)*55}ms`;observer?observer.observe(el):el.classList.add('in-view')});
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const p=qs('[data-parallax] img');if(p){const update=()=>{const r=p.parentElement.getBoundingClientRect(),n=(innerHeight-r.top)/(innerHeight+r.height);p.style.transform=`translateY(${(n-.5)*35}px) scale(1.07)`};update();addEventListener('scroll',update,{passive:true})}}
-qsa('[data-preview]').forEach(row=>{row.addEventListener('mouseenter',e=>{const fly=qs('.service-flyout'),img=qs('#servicePreview');if(!fly||!img)return;img.src=row.dataset.preview;fly.classList.add('visible')});row.addEventListener('mousemove',e=>{const fly=qs('.service-flyout');if(fly){fly.style.left=`${Math.min(e.clientX+30,innerWidth-350)}px`;fly.style.top=`${Math.min(e.clientY-110,innerHeight-250)}px`}});row.addEventListener('mouseleave',()=>qs('.service-flyout')?.classList.remove('visible'))});
+// Service list: the picture sits in the free space between title and text.
+const previewRows=qsa('[data-preview]'),flyout=qs('.service-flyout'),previewImage=qs('#servicePreview');
+const titleEnd=row=>{const range=document.createRange();range.selectNodeContents(qs('h3',row));return range.getBoundingClientRect().right};
+if(flyout&&previewImage)previewRows.forEach(row=>{
+  row.addEventListener('mouseenter',()=>{
+    const textStart=qs('p',row).getBoundingClientRect().left,box=row.getBoundingClientRect();
+    const width=Math.min(300,textStart-Math.max(...previewRows.map(titleEnd))-72);
+    if(width<130)return;
+    previewImage.src=row.dataset.preview;
+    Object.assign(flyout.style,{width:`${width}px`,height:`${width*.7}px`,left:`${textStart-width-36}px`,top:`${box.top+box.height/2-width*.35}px`});
+    flyout.classList.add('visible');
+  });
+  row.addEventListener('mouseleave',()=>flyout.classList.remove('visible'));
+});
+// Touch screens have no hover: light up the row crossing the middle of the screen.
+if('IntersectionObserver'in window&&matchMedia('(hover:none)').matches){
+  const lit=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('is-lit',e.isIntersecting)),{rootMargin:'-50% 0px -50%'});
+  qsa('.service-line').forEach(row=>lit.observe(row));
+}
+// Stacked chapters: CSS needs each height, so a tall one is read to the end before it is covered.
+if('ResizeObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const heights=new ResizeObserver(es=>es.forEach(e=>e.target.style.setProperty('--chapter-height',`${e.target.offsetHeight}px`)));
+  qsa('.service-chapters').forEach(group=>{const chapters=qsa('.service-chapter',group);if(chapters.length<2)return;group.classList.add('is-stacked');chapters.forEach(c=>heights.observe(c))});
+}
 qsa('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{qsa('[data-filter]').forEach(b=>b.classList.toggle('active',b===btn));const f=btn.dataset.filter;qsa('[data-category]').forEach(el=>{const ok=f==='all'||String(el.dataset.category).split(' ').includes(f);el.classList.toggle('hidden',!ok)})}));
 qsa('[data-demo-notice]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();showToast('Contenuto dimostrativo: verrà collegato al progetto definitivo.')}));
 if(cursor&&matchMedia('(pointer:fine)').matches){document.addEventListener('mousemove',e=>{cursor.style.left=`${e.clientX}px`;cursor.style.top=`${e.clientY}px`});qsa('[data-cursor]').forEach(el=>{el.addEventListener('mouseenter',()=>{cursor.classList.add('visible');qs('span',cursor).textContent=el.dataset.cursor||'Apri'});el.addEventListener('mouseleave',()=>cursor.classList.remove('visible'))})}
