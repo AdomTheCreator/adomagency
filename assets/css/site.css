@@ -30,3 +30,6 @@
 .method-band .process-row{grid-template-columns:70px 1fr 1fr;border-color:rgba(17,17,15,.3)}
 .method-band .process-row p{color:var(--ink)}
 @media(max-width:760px){.method-band .process-row p{grid-column:2}}
+
+/* Two-line home title: larger, to fill the width the third line used to balance. */
+@media(min-width:761px){body.home-page .hero-v050 h1{font-size:clamp(76px,11.4vw,210px)!important}}
