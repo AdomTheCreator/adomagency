@@ -32,9 +32,10 @@
   body main:not(#_#_) :is(.services-v050__head,.contact-after__head)>h2 br{display:none}
 
   /* Rows share the same rail */
-  body main:not(#_#_) .service-line{grid-template-columns:var(--rail) minmax(0,1.5fr) minmax(200px,1fr) 34px!important;gap:0 20px!important;column-gap:0!important;padding-block:24px!important}
-  body main:not(#_#_) .service-line p{display:block;font-size:15px!important;padding-right:20px}
+  body main:not(#_#_) .service-line{grid-template-columns:var(--rail) minmax(0,1.7fr) minmax(200px,1fr) 34px!important;gap:0 20px!important;column-gap:0!important;padding-block:24px!important}
+  body main:not(#_#_) .service-line p{display:block;text-wrap:balance;font-size:15px!important;padding-right:20px}
   body main:not(#_#_) .services-extra .service-line h3{grid-column:2}
+  body main:not(#_#_) :is(.service-line,.process-row) h3{padding-right:28px}
   body main:not(#_#_) .service-line h3,body main:not(#_#_) .process-row h3{font-size:clamp(32px,4vw,58px)!important}
   body main:not(#_#_) .process-row{grid-template-columns:var(--rail) minmax(0,1fr) minmax(0,1fr)!important;gap:0!important;padding-block:24px!important}
   body main:not(#_#_) .process-row p{font-size:16px!important}
@@ -106,11 +107,31 @@
 /* Was dark on dark on the Dynamic QR page */
 .qr-product-visual__bottom strong{color:var(--paper)}
 
-/* The five crafts are listed in the phone menu only */
+/* Header: solid, so it stays clean over lime, cream and pictures */
+body .site-header:not(#_#_) .site-header__shell{background:rgba(17,17,15,.94)!important;box-shadow:0 10px 30px rgba(17,17,15,.16)!important}
+body .site-header:not(#_#_) .header-actions{gap:22px!important}
+body .site-header:not(#_#_) .menu-toggle{min-height:44px;gap:12px;color:var(--paper)}
+
+/* The five crafts are listed in the full-screen menu (tablet and phone) */
 .menu-panel__crafts{display:none}
 
-@media(min-width:761px) and (max-width:1100px){
+@media(min-width:761px) and (max-width:1120px){
   body main:not(#_#_) .service-approach-v055__side{grid-column:1/-1!important;justify-self:stretch!important;width:100%!important;max-width:none!important;margin-left:0!important}
+}
+
+/* Full-screen menu on tablets: full-width links, then crafts and contacts */
+@media(min-width:761px) and (max-width:1120px){
+  body .menu-panel:not(#_#_) .menu-panel__body{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important;align-content:space-between!important;align-items:end!important;gap:32px 48px!important;padding:clamp(20px,4vh,52px) 0 clamp(20px,3.5vh,40px)!important;min-height:0;overflow:auto}
+  body .menu-panel:not(#_#_) .menu-panel__nav{grid-column:1/-1}
+  body .menu-panel:not(#_#_) .menu-panel__nav a{grid-template-columns:56px minmax(0,1fr) auto!important;align-items:center!important;column-gap:0;padding:clamp(8px,2.4vh,28px) 0!important}
+  body .menu-panel:not(#_#_) .menu-panel__nav strong{font-size:min(11vw,10.5vh)!important;line-height:.95!important}
+  body .menu-panel:not(#_#_) .menu-panel__nav em{padding:0 0 0 24px!important;font-size:16px!important;text-align:right}
+  body .menu-panel:not(#_#_) .menu-panel__crafts{display:grid;grid-template-columns:repeat(2,max-content);gap:6px 44px;padding-left:56px}
+  body .menu-panel:not(#_#_) .menu-panel__crafts a{padding:6px 0;font-size:20px;font-weight:500;line-height:1.2}
+  body .menu-panel:not(#_#_) .menu-panel__aside{border:0!important;padding:0!important;gap:10px!important;text-align:right}
+  body .menu-panel:not(#_#_) .menu-panel__aside>p{display:none}
+  body .menu-panel:not(#_#_) .menu-close{font-size:12px}
+  body .menu-panel:not(#_#_) .menu-panel__aside div{font-size:17px!important}
 }
 
 /* Tablets and narrow windows */
