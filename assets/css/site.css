@@ -33,3 +33,7 @@
 
 /* Two-line home title: larger, to fill the width the third line used to balance. */
 @media(min-width:761px){body.home-page .hero-v050 h1{font-size:clamp(76px,11.4vw,210px)!important}}
+
+/* Extra services: same rows as the home list, without the number column. */
+.services-extra .service-line{grid-template-columns:1.4fr minmax(180px,.65fr) 34px}
+@media(max-width:760px){.services-extra .service-line{grid-template-columns:1fr 32px}}

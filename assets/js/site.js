@@ -9,16 +9,6 @@ if(!location.hash){
   try{scrollTo({top:0,left:0,behavior:'auto'})}catch{}
 }
 
-const ensureServicesQrLinks=()=>{
-  qsa('.nav-mega--services .nav-mega__links').forEach(box=>{
-    if(qs('a[href*="dynamic-qr"]',box))return;
-    const link=document.createElement('a');
-    link.href='/dynamic-qr/';
-    link.innerHTML='<strong>Dynamic QR</strong><span>QR aggiornabili, gestiti da noi.</span>';
-    box.appendChild(link);
-  });
-};
-ensureServicesQrLinks();
 menuLinks.forEach(link=>{
   let linkedFile='';
   try{linkedFile=new URL(link.getAttribute('href'),location.href).pathname.split('/').filter(Boolean).pop()||'index.html'}catch{}
@@ -77,7 +67,7 @@ const releaseIncomingWipe=()=>{
     const wait=Math.max(0,420-(performance.now()-started));
     setTimeout(()=>{
       // Position the page while the transition still covers the screen.
-      if(location.hash) scrollToHash(location.hash,'auto');
+      if(location.hash) scrollToHash(location.hash,'instant');
       else scrollTo({top:0,left:0,behavior:'auto'});
       onScroll();
       requestAnimationFrame(()=>requestAnimationFrame(()=>wipe.classList.add('is-ready')));
