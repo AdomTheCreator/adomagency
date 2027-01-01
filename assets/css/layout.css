@@ -1,0 +1,206 @@
+/* Layout below 1840px. Loaded last: it overrides the older versioned files.
+   ":not(#_#_)" only raises specificity above the older per-page files.
+   One grid everywhere: a label rail on the left, content aligned on the second column. */
+
+@media(max-width:1839px){
+  html body{--rail:clamp(144px,13vw,200px);--sec:clamp(64px,6.6vw,104px)}
+  body main:not(#_#_) .section-number,body main:not(#_#_) .section-label{font-size:11px!important}
+  body .site-footer p{word-spacing:0!important}
+
+  /* Openings follow their content, not the window height. */
+  body main:not(#_#_) .page-hero,body main:not(#_#_) .contact-hero{min-height:0!important;padding-bottom:clamp(40px,4.6vw,72px)!important}
+}
+
+@media(min-width:761px) and (max-width:1839px){
+  body main:not(#_#_) .page-hero,body main:not(#_#_) .contact-hero,body main:not(#_#_) .hero-v050{padding-top:132px!important}
+  body main:not(#_#_) .hero-v050{min-height:0!important}
+  body main:not(#_#_) .page-hero h1,body main:not(#_#_) .contact-hero h1{margin-top:clamp(36px,4.4vw,64px)!important}
+  body main:not(#_#_) .page-hero__meta p,body main:not(#_#_) .contact-hero__meta p{margin:0!important}
+  body main:not(#_#_) .page-shape{width:clamp(84px,9vw,130px)!important;height:clamp(84px,9vw,130px)!important}
+  body main:not(#_#_) .contact-orbit{width:clamp(84px,9vw,130px)!important;height:clamp(84px,9vw,130px)!important;bottom:11.5vw}
+
+  /* Section spacing */
+  body main:not(#_#_) :is(.agency-intro-v050,.services-v050,.service-approach-v055,.about-collage,.values-section,.founder-section,.faq-section,.contact-main,.contact-after,.service-process){padding-top:var(--sec)!important;padding-bottom:var(--sec)!important}
+  body main:not(#_#_) .agency-intro-v050{padding-bottom:0!important}
+  body main:not(#_#_) .service-chapter{padding-top:var(--sec)!important;padding-bottom:var(--sec)!important}
+
+  /* Section heads: label | title, text under the title */
+  body main:not(#_#_) :is(.services-v050__head,.values-head,.process-head,.contact-after__head){display:grid!important;grid-template-columns:var(--rail) minmax(0,1fr)!important;gap:0!important;align-items:start!important;margin-bottom:clamp(32px,3.6vw,56px)!important}
+  body main:not(#_#_) :is(.services-v050__head,.values-head,.process-head,.contact-after__head)>.section-number{padding:1.4vw 16px 0 0}
+  body main:not(#_#_) :is(.services-v050__head,.values-head,.process-head,.contact-after__head)>h2{grid-column:2;margin:0!important;font-size:clamp(48px,6.4vw,100px)!important;line-height:.98!important}
+  body main:not(#_#_) :is(.services-v050__head,.process-head)>p{grid-column:2!important;max-width:560px!important;margin:18px 0 0!important}
+  body main:not(#_#_) :is(.services-v050__head,.contact-after__head)>h2 br{display:none}
+
+  /* Rows share the same rail */
+  body main:not(#_#_) .service-line{grid-template-columns:var(--rail) minmax(0,1.5fr) minmax(200px,1fr) 34px!important;gap:0 20px!important;column-gap:0!important;padding-block:24px!important}
+  body main:not(#_#_) .service-line p{display:block;font-size:15px!important;padding-right:20px}
+  body main:not(#_#_) .services-extra .service-line h3{grid-column:2}
+  body main:not(#_#_) .service-line h3,body main:not(#_#_) .process-row h3{font-size:clamp(32px,4vw,58px)!important}
+  body main:not(#_#_) .process-row{grid-template-columns:var(--rail) minmax(0,1fr) minmax(0,1fr)!important;gap:0!important;padding-block:24px!important}
+  body main:not(#_#_) .process-row p{font-size:16px!important}
+
+  /* Home */
+  body main:not(#_#_) .agency-intro-v050__grid{grid-template-columns:var(--rail) minmax(0,1fr) auto!important;gap:0!important;align-items:end}
+  body main:not(#_#_) .agency-intro-v050 .section-label{align-self:start;padding-top:1.2vw}
+  body main:not(#_#_) .agency-intro-v050__copy{padding-right:32px}
+  body main:not(#_#_) .agency-intro-v050 .circle-link{grid-column:3!important;width:clamp(84px,9vw,124px)!important;height:clamp(84px,9vw,124px)!important;min-width:0!important}
+  body main:not(#_#_) .agency-intro-v050 h2{font-size:clamp(44px,5.8vw,90px)!important}
+  body main:not(#_#_) .agency-intro-v050__copy p{margin-top:28px!important;font-size:clamp(18px,1.5vw,22px)!important}
+  body main:not(#_#_) .brand-band-v050__text{padding:clamp(36px,3.6vw,56px) 20px!important}
+  body main:not(#_#_) .brand-band-v050__grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:5vw!important;align-items:center!important}
+  body main:not(#_#_) .brand-band-v050__mark{width:100%!important;max-width:620px!important;min-width:0!important}
+  body main:not(#_#_) .method-band .process-list{margin-top:clamp(36px,4vw,60px)!important}
+  body main:not(#_#_) .method-band{padding-bottom:var(--sec)!important}
+
+  /* Services: text and picture of the same height */
+  body main:not(#_#_) .service-chapter,body main:not(#_#_) .service-chapter__grid{min-height:0!important}
+  body main:not(#_#_) .service-chapter__grid>*{grid-row:1!important;position:static!important}
+  body main:not(#_#_) .service-chapter__image.qr-product-visual{position:relative!important}
+  body main:not(#_#_) .service-chapter__grid{grid-template-columns:var(--rail) minmax(0,1fr) minmax(0,1fr)!important;gap:0 clamp(28px,4vw,64px)!important;column-gap:0!important;align-items:center!important}
+  body main:not(#_#_) .service-chapter__index{align-self:start}
+  body main:not(#_#_) .service-chapter__content{padding-right:clamp(28px,4vw,64px)}
+  body main:not(#_#_) .service-chapter__grid--reverse .service-chapter__content{padding:0 0 0 clamp(28px,4vw,64px)}
+  body main:not(#_#_) .service-chapter__content h2{font-size:clamp(44px,6vw,92px)!important;margin-bottom:24px!important}
+  body main:not(#_#_) .service-chapter__content p{font-size:clamp(16px,1.4vw,20px)!important}
+  body main:not(#_#_) .service-chapter__content ul{margin-top:28px!important}
+  body main:not(#_#_) .service-chapter__image:not(.qr-product-visual) img{height:auto!important;min-height:0!important;aspect-ratio:1/1;max-height:520px;width:100%;object-fit:cover}
+  body main:not(#_#_) .service-chapter__image:not(.qr-product-visual){aspect-ratio:auto!important;height:auto!important;min-height:0!important}
+  body main:not(#_#_) .service-approach-v055__inner{gap:clamp(32px,4vw,60px)!important}
+  body main:not(#_#_) .service-approach-v055__main h2,body main:not(#_#_) .service-approach-v055__main h2 span{font-size:clamp(54px,7vw,106px)!important}
+  body main:not(#_#_) .service-approach-v055__steps article{min-height:160px!important;align-content:start!important}
+  body main:not(#_#_) .service-approach-v055__steps p{font-size:15px!important}
+  body main:not(#_#_) .engagement-grid article{min-height:0!important}
+  body main:not(#_#_) .engagement-grid h3{margin-top:36px!important;font-size:clamp(32px,3.8vw,52px)!important}
+  body main:not(#_#_) .engagement-grid em{margin-top:28px!important;font-size:11px!important}
+  body main:not(#_#_) .qr-services-pricebar p{font-size:13px!important;max-width:none!important}
+  body main:not(#_#_) .faq-title h2{margin:20px 0 0!important;font-size:clamp(48px,6.4vw,100px)!important}
+
+  /* Agency */
+  body main:not(#_#_) .about-photo--one{min-height:0!important;height:auto!important}
+  body main:not(#_#_) .about-collage__grid{grid-template-rows:auto 190px!important}
+  body main:not(#_#_) .about-photo--one img{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover}
+  body main:not(#_#_) .about-photo--one{position:relative}
+  body main:not(#_#_) .about-copy h2{font-size:clamp(34px,4.3vw,62px)!important}
+  body main:not(#_#_) .about-copy{align-content:start;padding-block:24px!important}
+  body main:not(#_#_) .values-grid article{min-height:0!important;padding-block:26px 34px!important}
+  body main:not(#_#_) .values-grid h3{margin:30px 0 10px!important;font-size:clamp(36px,4.4vw,64px)!important}
+  body main:not(#_#_) .founder-copy{grid-template-columns:var(--rail) minmax(0,1fr)!important;column-gap:0!important}
+  body main:not(#_#_) .founder-copy>*{grid-column:2}
+  body main:not(#_#_) .founder-copy>.section-number{grid-column:1}
+  body main:not(#_#_) .founder-copy h2{font-size:clamp(44px,5.6vw,80px)!important}
+  body main:not(#_#_) .founder-copy blockquote{margin:36px 0!important;font-size:clamp(28px,3.1vw,46px)!important}
+  body main:not(#_#_) .numbers-section{padding-block:56px!important}
+  body main:not(#_#_) .numbers-grid strong{margin-top:24px!important}
+  body main:not(#_#_) .numbers-grid p{font-size:15px!important}
+
+  /* Contact */
+  body main:not(#_#_) .contact-aside{position:sticky;top:120px;align-self:start}
+  body main:not(#_#_) .contact-aside h2{margin-block:28px!important}
+  body main:not(#_#_) .contact-direct{margin-block:36px!important}
+  body main:not(#_#_) .service-option__body{min-height:88px!important}
+  body main:not(#_#_) .contact-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  body main:not(#_#_) .contact-steps article{min-height:0!important;padding-bottom:32px!important}
+  body main:not(#_#_) .contact-steps h3{margin:36px 0 12px!important;font-size:clamp(28px,3.6vw,48px)!important}
+}
+
+/* Was dark on dark on the Dynamic QR page */
+.qr-product-visual__bottom strong{color:var(--paper)}
+
+/* The five crafts are listed in the phone menu only */
+.menu-panel__crafts{display:none}
+
+@media(min-width:761px) and (max-width:1100px){
+  body main:not(#_#_) .service-approach-v055__side{grid-column:1/-1!important;justify-self:stretch!important;width:100%!important;max-width:none!important;margin-left:0!important}
+}
+
+/* Tablets and narrow windows */
+@media(min-width:761px) and (max-width:1000px){
+  body main:not(#_#_) .numbers-grid article:nth-child(3){border-bottom:0!important}
+  body main:not(#_#_) .contact-main__grid{grid-template-columns:minmax(0,1fr)!important;gap:48px!important}
+  body main:not(#_#_) .contact-aside{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+  body main:not(#_#_) .contact-aside>*{grid-column:1}
+  body main:not(#_#_) .contact-aside>.contact-direct{grid-column:2;grid-row:2;align-self:center;margin:0!important}
+  body main:not(#_#_) .contact-aside>.availability{grid-column:2;grid-row:3;align-self:start}
+  body main:not(#_#_) .contact-aside h2{margin-block:18px 0!important}
+  body main:not(#_#_) .service-chapter__image:not(.qr-product-visual) img{aspect-ratio:4/5}
+  body main:not(#_#_) .qr-services-pricebar__inner{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  body main:not(#_#_) .qr-services-pricebar__lead{grid-column:1/-1!important;min-height:0!important}
+  body main:not(#_#_) .qr-services-pricebar__plan{min-height:0!important}
+  body main:not(#_#_) .hero-v050__intro span{white-space:nowrap}
+}
+
+/* Phones */
+@media(max-width:760px){
+  body main:not(#_#_) .page-hero,body main:not(#_#_) .contact-hero{padding-top:104px!important}
+  body main:not(#_#_) .page-hero h1,body main:not(#_#_) .contact-hero h1{margin-top:44px!important}
+  body main:not(#_#_) .page-hero--about h1,body main:not(#_#_) .page-hero--ink h1{margin-top:44px!important}
+  /* Decorative circle, and a mail link repeated just below */
+  body main:not(#_#_) .page-shape,body main:not(#_#_) .contact-orbit{display:none!important}
+
+  body main:not(#_#_) :is(.agency-intro-v050,.services-v050,.service-approach-v055,.about-collage,.values-section,.founder-section,.faq-section,.contact-main,.contact-after,.service-process){padding-top:56px!important;padding-bottom:56px!important}
+  body main:not(#_#_) .agency-intro-v050{padding-bottom:0!important}
+  body main:not(#_#_) .services-v050__head h2 br,body main:not(#_#_) .contact-after__head h2 br{display:none}
+  body main:not(#_#_) .services-v050__head{margin-bottom:28px!important}
+
+  /* Home: arrow beside the text instead of alone on its own row */
+  body main:not(#_#_) .agency-intro-v050__grid{position:relative}
+  body main:not(#_#_) .agency-intro-v050__copy p{padding-right:84px!important;margin-top:20px!important}
+  body main:not(#_#_) .agency-intro-v050 .circle-link{position:absolute!important;right:0;bottom:0;width:60px!important;height:60px!important;min-width:0!important;margin:0!important}
+  body main:not(#_#_) .agency-intro-v050 .circle-link i{font-size:22px!important}
+
+  /* Services: number beside the title, picture first, then text and a two-column list */
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)){padding-block:44px 48px!important}
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)) .service-chapter__grid{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;align-items:baseline;gap:0!important}
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)) .service-chapter__content{display:contents}
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)) .service-chapter__content h2{order:1;margin:0!important}
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)) .service-chapter__index{order:2;margin:0!important}
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)) .service-chapter__image{order:3;grid-column:1/-1!important;margin:22px 0 0!important}
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)) .service-chapter__image img{aspect-ratio:16/10!important;height:auto!important;min-height:0!important;max-height:none!important;width:100%!important;object-fit:cover}
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)) .service-chapter__image{aspect-ratio:auto!important;height:auto!important;min-height:0!important}
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)) .service-chapter__content p{order:4;grid-column:1/-1!important;margin:20px 0 0!important}
+  body main:not(#_#_) .service-chapter:not(:has(.qr-product-visual)) .service-chapter__content ul{order:5;grid-column:1/-1!important;margin:20px 0 0!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+  body main:not(#_#_) .service-chapter__index p{display:none}
+  body main:not(#_#_) .service-chapter--qr{padding-block:56px!important}
+  body main:not(#_#_) .service-chapter--qr .service-chapter__index{display:none}
+
+  /* Short lists as rows: number | title and text */
+  body main:not(#_#_) :is(.service-approach-v055__steps,.values-grid,.engagement-grid,.contact-steps)>article{display:grid!important;grid-template-columns:36px minmax(0,1fr)!important;min-height:0!important;padding:18px 0 20px!important;align-items:baseline;align-content:start;gap:0!important}
+  body main:not(#_#_) :is(.service-approach-v055__steps,.values-grid,.engagement-grid,.contact-steps)>article>*{grid-column:2;margin:0!important}
+  body main:not(#_#_) :is(.service-approach-v055__steps,.values-grid,.engagement-grid,.contact-steps)>article>span{grid-column:1;grid-row:1;padding:0!important}
+  body main:not(#_#_) :is(.service-approach-v055__steps,.values-grid,.engagement-grid,.contact-steps)>article>:is(h3,strong){font-size:28px!important;line-height:1.05!important}
+  body main:not(#_#_) :is(.service-approach-v055__steps,.values-grid,.engagement-grid,.contact-steps)>article>p{margin-top:8px!important}
+  body main:not(#_#_) .engagement-grid>article>em{margin-top:10px!important;font-size:11px!important}
+  body main:not(#_#_) .service-approach-v055__steps>article:last-child{padding-inline:15px!important;margin-inline:-15px}
+  body main:not(#_#_) .service-approach-v055__inner{gap:32px!important}
+
+  body main:not(#_#_) .qr-services-pricebar p{max-width:none!important;font-size:13px!important}
+  body main:not(#_#_) .mega-cta__link{font-size:12.4vw!important}
+
+  /* Agency */
+  body main:not(#_#_) .about-photo--two{display:none!important}
+  body main:not(#_#_) .about-sticker{min-height:0!important;height:auto!important;gap:28px}
+  body main:not(#_#_) .numbers-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;padding-block:12px}
+  body main:not(#_#_) .numbers-grid article{padding:18px 10px 18px 0!important;min-height:0!important;border-left:0!important;border-right:0!important}
+  body main:not(#_#_) .numbers-grid article:nth-child(even){padding-left:10px!important}
+  body main:not(#_#_) .numbers-grid article:nth-child(2){border-top:0!important}
+  body main:not(#_#_) .numbers-grid article:nth-child(3){border-bottom:0!important}
+  body main:not(#_#_) .numbers-grid strong{font-size:22px!important;margin:10px 0 6px!important}
+  body main:not(#_#_) .numbers-grid p{font-size:13px!important;margin:0!important}
+
+  /* Contact: choices on two columns */
+  body main:not(#_#_) .contact-hero__title{margin-top:44px!important}
+  body main:not(#_#_) .contact-hero h1{margin-top:0!important}
+  body main:not(#_#_) .contact-main__grid{gap:36px!important}
+  body main:not(#_#_) .contact-aside h2{margin-block:18px!important}
+  body main:not(#_#_) .contact-direct{margin-block:24px!important}
+  body.page-contact main .service-options{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.page-contact main .service-option__body{min-height:60px!important;padding:10px 12px!important;display:flex!important;align-items:center!important}
+  body.page-contact main .service-option :is(small,i){display:none!important}
+  body.page-contact main .service-option strong{font-size:14px!important;line-height:1.15!important}
+
+  /* Menu: crafts fill the middle, contacts stay at the bottom */
+  body .menu-panel:not(#_#_) .menu-panel__body{height:100%!important;grid-template-rows:auto minmax(0,1fr) auto!important;align-content:stretch!important;gap:0!important}
+  body .menu-panel:not(#_#_){grid-template-rows:auto minmax(0,1fr) auto!important}
+  body .menu-panel:not(#_#_) .menu-panel__crafts{display:grid;align-content:start;padding:18px 0 18px 33px;overflow:auto}
+  body .menu-panel:not(#_#_) .menu-panel__crafts a{padding:clamp(6px,1.25dvh,12px) 0;font-size:clamp(18px,5.6vw,23px);font-weight:500;line-height:1.2}
+}

@@ -2,7 +2,7 @@
 'use strict';
 const qs=(s,r=document)=>r.querySelector(s),qsa=(s,r=document)=>[...r.querySelectorAll(s)];
 const body=document.body,header=qs('.site-header'),panel=qs('.menu-panel'),toggle=qs('.menu-toggle'),close=qs('.menu-close'),toast=qs('.toast'),cursor=qs('.cursor'),progress=qs('.scroll-progress');
-const menuLinks=qsa('.menu-panel__nav a');
+const menuLinks=qsa('.menu-panel nav a');
 const pageFile=location.pathname.split('/').filter(Boolean).pop()||'index.html';
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 if(!location.hash){
