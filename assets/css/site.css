@@ -37,3 +37,6 @@
 /* Extra services: same rows as the home list, without the number column. */
 .services-extra .service-line{grid-template-columns:1.4fr minmax(180px,.65fr) 34px}
 @media(max-width:760px){.services-extra .service-line{grid-template-columns:1fr 32px}}
+
+/* Contact title: lift the round link above the long second line, which it used to cover. */
+@media(min-width:761px){.contact-orbit{bottom:10.5vw}}

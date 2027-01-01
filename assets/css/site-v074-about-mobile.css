@@ -59,7 +59,7 @@
     width:100%;
     max-width:none;
     margin:50px 0 0;
-    font-size:clamp(50px,16.5vw,66px)!important;
+    font-size:clamp(50px,16vw,66px)!important;
     line-height:.88!important;
     letter-spacing:-.065em!important;
     word-spacing:0!important;
