@@ -298,3 +298,5 @@ body main:not(#_#_) .method-band h2{font-size:clamp(32px,4.5vw,68px)!important}
 /* Home title: "FARSI NOTARE." is 7.5em wide */
 body.home-page main:not(#_#_) .hero-v050 h1{font-size:clamp(76px,11.4vw,190px)!important}
 @media(max-width:760px){body.home-page main:not(#_#_) .hero-v050 h1{font-size:11.7vw!important}}
+body.home-page main:not(#_#_) .hero-v050 h1{letter-spacing:-.028em!important}
+body.home-page main:not(#_#_) .hero-v050__bottom .line-link{white-space:nowrap}
