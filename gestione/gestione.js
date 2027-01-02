@@ -76,6 +76,16 @@
         return active ? `"${code.name}" è in pausa.` : `"${code.name}" è di nuovo attivo.`;
       });
     });
+    li.querySelector('[data-do=delete]').addEventListener('click', e => {
+      if (!confirm(`Eliminare per sempre "${code.name}" e le sue scansioni?\n\nI QR già stampati smetteranno di funzionare. Non si può annullare: se vuoi solo fermarlo, usa la pausa.`)) return;
+      run(e, async () => {
+        // The cascade also removes its links and scans.
+        const deleted = await call('/rest/v1/qr_codes?id=eq.' + code.id, { method: 'DELETE', headers: { Prefer: 'return=representation' } });
+        await load();
+        if (!deleted?.length) throw new Error('QR non eliminato. Ricarica la pagina e riprova.');
+        return `"${code.name}" eliminato.`;
+      });
+    });
     return li;
   }
 

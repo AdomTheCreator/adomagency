@@ -19,6 +19,7 @@ button{font:inherit;font-weight:700;min-height:50px;padding:10px 20px;border:1px
 button:active{transform:scale(.98)}
 button:disabled{opacity:.5;cursor:progress}
 .ghost{background:transparent;color:inherit;border-color:currentColor}
+.danger{color:#a3200d;margin-left:auto}
 .link{background:none;border:0;color:inherit;text-decoration:underline;padding:0}
 :focus-visible{outline:3px solid var(--acid);outline-offset:0;box-shadow:0 0 0 5px var(--ink)}
 @media(hover:hover){button:hover{background:var(--acid);color:var(--ink)}.link:hover{background:none}}
@@ -30,4 +31,4 @@ button:disabled{opacity:.5;cursor:progress}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
 #message{margin:0 0 24px;padding:14px 18px;background:var(--acid);font-weight:600}
 #message.error{background:#ffd9d2}
-@media(max-width:620px){.fields,.row-form{grid-template-columns:1fr}.panel{padding:18px}button{width:100%}.top button{width:auto}}
+@media(max-width:620px){.fields,.row-form{grid-template-columns:1fr}.panel{padding:18px}button{width:100%}.danger{margin-left:0}.top button{width:auto}}
