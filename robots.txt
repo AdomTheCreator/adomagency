@@ -1,6 +1,3 @@
 User-agent: *
 Allow: /
 Disallow: /legal/
-
-# Client development demos
-Disallow: /client-demos/
