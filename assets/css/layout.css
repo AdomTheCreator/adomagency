@@ -287,3 +287,11 @@ body main:not(#_#_) .contact-hero h1{font-size:clamp(40px,11vw,160px)!important}
   body main:not(#_#_) .contact-hero h1{font-size:11.6vw!important}
   body.dynamic-qr-page main:not(#_#_) .page-hero h1{font-size:12.6vw!important}
 }
+body main:not(#_#_) .faq-title h2{font-size:clamp(24px,3.2vw,54px)!important}
+body main:not(#_#_) .method-band h2{font-size:clamp(32px,4.5vw,68px)!important}
+@media(max-width:760px){
+  /* Section titles stay below the page title */
+  body main:not(#_#_) .method-band h2{font-size:9.6vw!important}
+  body main:not(#_#_) :is(.service-chapter__content,.faq-title,.about-copy,.founder-copy,.values-head) h2,body.services-page main:not(#_#_) :is(.services-v050__head,.process-head)>h2{font-size:8.4vw!important}
+}
+@media(max-width:760px){body main:not(#_#_) .legal-content h2{font-size:26px!important}}
