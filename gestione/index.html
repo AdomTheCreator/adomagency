@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://jehmqvuynolptqcipcgl.supabase.co; form-action 'none'; base-uri 'none'">
+<title>Gestione QR | Adom Agency</title>
+<link rel="icon" href="/assets/img/favicon-adom.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/gestione/gestione.css?v=1">
+</head>
+<body>
+<header class="top">
+  <img src="/assets/img/adom-logo.svg" alt="Adom Agency" width="52" height="30">
+  <h1>Gestione QR</h1>
+  <button type="button" class="ghost" id="logout" hidden>Esci</button>
+</header>
+<main>
+  <p id="message" role="status" aria-live="polite" hidden></p>
+
+  <form id="login" class="panel narrow" hidden>
+    <h2>Accedi</h2>
+    <label>Email<input name="email" type="email" autocomplete="username" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Entra</button>
+    <button type="button" class="link" id="forgot">Password dimenticata</button>
+  </form>
+
+  <form id="reset" class="panel narrow" hidden>
+    <h2>Scegli una nuova password</h2>
+    <label>Nuova password<input name="password" type="password" autocomplete="new-password" minlength="12" required></label>
+    <p class="hint">Almeno 12 caratteri.</p>
+    <button type="submit">Salva la password</button>
+  </form>
+
+  <div id="app" hidden>
+    <form id="create" class="panel">
+      <h2>Nuovo QR</h2>
+      <div class="fields">
+        <label>Nome<input name="name" minlength="2" maxlength="160" placeholder="Menu Bar Centrale" required></label>
+        <label>Codice<input name="slug" pattern="[a-z0-9][a-z0-9\-]{2,63}" placeholder="menu-bar-centrale" title="Da 3 a 64 caratteri: lettere minuscole, numeri e trattini" required></label>
+        <label class="wide">Link di destinazione<input name="url" inputmode="url" placeholder="https://" required></label>
+      </div>
+      <p class="hint">Il codice finisce dentro il QR stampato e non si potrà cambiare. Il link sì, quando vuoi.</p>
+      <button type="submit">Crea QR</button>
+    </form>
+    <section aria-labelledby="list-title">
+      <h2 id="list-title">I tuoi QR</h2>
+      <p id="empty" class="hint" hidden>Nessun QR. Crea il primo qui sopra.</p>
+      <ul id="list"></ul>
+    </section>
+  </div>
+</main>
+<template id="row">
+  <li class="panel">
+    <div class="row-head"><h3></h3><span class="state"></span></div>
+    <p class="meta"></p>
+    <form class="row-form">
+      <label>Link di destinazione<input name="url" inputmode="url" required></label>
+      <button type="submit">Salva link</button>
+    </form>
+    <div class="actions">
+      <button type="button" class="ghost" data-do="png">Scarica PNG</button>
+      <button type="button" class="ghost" data-do="toggle"></button>
+    </div>
+  </li>
+</template>
+<script src="/gestione/qrcode.js?v=1"></script>
+<script src="/gestione/gestione.js?v=1"></script>
+</body>
+</html>
