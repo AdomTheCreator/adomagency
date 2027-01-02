@@ -263,3 +263,27 @@ body .site-header:not(#_#_) .menu-toggle{min-height:44px;gap:12px;color:var(--pa
 
 /* site.js already scrolls smoothly; the native one raced it and overshot on arrival */
 html{scroll-behavior:auto!important}
+
+/* Titles: one line where the text allows it, never more than two.
+   Sizes follow the longest line of each group. */
+body main:not(#_#_) .page-hero h1:has(em){white-space:nowrap;line-height:.98!important}
+body.services-page:not(.dynamic-qr-page) main:not(#_#_) .page-hero h1,body main:not(#_#_) .page-hero--about h1{font-size:clamp(28px,8vw,150px)!important}
+body main:not(#_#_) .service-chapter__content h2{font-size:clamp(34px,4.3vw,76px)!important}
+body main:not(#_#_) .service-approach-v055__main h2,body main:not(#_#_) .service-approach-v055__main h2 span{font-size:clamp(40px,6.2vw,104px)!important}
+body main:not(#_#_) .agency-intro-v050 h2{font-size:clamp(34px,4.6vw,74px)!important}
+body main:not(#_#_) .about-copy h2{font-size:clamp(33px,4vw,66px)!important}
+body main:not(#_#_) .founder-copy h2{font-size:clamp(40px,5.2vw,72px)!important}
+body main:not(#_#_) :is(.services-v050__head,.contact-after__head)>h2{font-size:clamp(48px,6.2vw,96px)!important}
+body main:not(#_#_) .contact-hero h1{font-size:clamp(40px,11vw,160px)!important}
+@media(max-width:760px){
+  body main:not(#_#_) .service-chapter__content h2{font-size:10vw!important}
+  body main:not(#_#_) .service-approach-v055__main h2,body main:not(#_#_) .service-approach-v055__main h2 span{font-size:8.8vw!important}
+  body main:not(#_#_) .about-copy h2{font-size:10vw!important}
+  body main:not(#_#_) .agency-intro-v050 h2{font-size:9.3vw!important}
+  body.services-page:not(.dynamic-qr-page) main:not(#_#_) .page-hero h1,body main:not(#_#_) .page-hero--about h1{font-size:9vw!important}
+  body main:not(#_#_) .founder-copy h2{font-size:11vw!important}
+  body main:not(#_#_) .services-v050__head>h2{font-size:12vw!important}
+  body main:not(#_#_) .contact-after__head>h2{font-size:10vw!important}
+  body main:not(#_#_) .contact-hero h1{font-size:11.6vw!important}
+  body.dynamic-qr-page main:not(#_#_) .page-hero h1{font-size:12.6vw!important}
+}
