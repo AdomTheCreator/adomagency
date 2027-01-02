@@ -300,3 +300,5 @@ body.home-page main:not(#_#_) .hero-v050 h1{font-size:clamp(76px,11.4vw,190px)!i
 @media(max-width:760px){body.home-page main:not(#_#_) .hero-v050 h1{font-size:11.7vw!important}}
 body.home-page main:not(#_#_) .hero-v050 h1{letter-spacing:-.028em!important}
 body.home-page main:not(#_#_) .hero-v050__bottom .line-link{white-space:nowrap}
+
+.qr-quote{align-self:flex-start;margin-top:18px;padding:6px 0;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px}
