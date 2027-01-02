@@ -295,3 +295,38 @@ body main:not(#_#_) .method-band h2{font-size:clamp(32px,4.5vw,68px)!important}
   body main:not(#_#_) :is(.service-chapter__content,.faq-title,.about-copy,.founder-copy,.values-head) h2,body.services-page main:not(#_#_) :is(.services-v050__head,.process-head)>h2{font-size:8.4vw!important}
 }
 @media(max-width:760px){body main:not(#_#_) .legal-content h2{font-size:26px!important}}
+
+/* Home opening: the idea is an outline, the result is solid.
+   Below, five pictures cut at the angle of the logo (33.7deg, tan = .667). */
+body.home-page main:not(#_#_) .hero-v050{display:flex;flex-direction:column;justify-content:flex-start;min-height:min(100svh,1080px)!important;padding:112px 0 0!important}
+body.home-page main:not(#_#_) .hero-v050__intro{padding-bottom:0!important;border:0!important}
+body.home-page main:not(#_#_) .hero-v050__title{padding:clamp(18px,3svh,36px) 0!important}
+body.home-page main:not(#_#_) .hero-v050__bottom{border:0!important;padding:0 0 clamp(24px,4svh,44px)!important;align-items:center!important}
+@supports(-webkit-text-stroke:1px #000){
+  body.home-page main:not(#_#_) .hero-v050 h1 span:first-child{color:transparent;-webkit-text-stroke:clamp(1.25px,.16vw,2.5px) var(--paper);paint-order:stroke}
+}
+.hero-cuts{flex:1 0 clamp(200px,29svh,420px);display:flex;gap:clamp(6px,.7vw,12px);container-type:size;overflow:hidden}
+.hero-cuts a{position:relative;flex:1 1 0;overflow:hidden;transform:skewX(33.7deg);transition:flex-grow .5s var(--ease)}
+.hero-cuts a:first-child{margin-left:-34cqh;flex-grow:1.25}
+.hero-cuts a:first-child img{object-position:50% 78%}
+.hero-cuts a:last-child{margin-right:-34cqh;flex-grow:1.25}
+.hero-cuts a::after{content:"";position:absolute;inset:auto 0 0;height:84px;background:linear-gradient(transparent,var(--ink))}
+.hero-cuts img{position:absolute;top:0;left:50%;width:calc(38cqw + 70cqh);max-width:none;height:100%;object-fit:cover;transform:translateX(-50%) skewX(-33.7deg)}
+.hero-cuts span{position:absolute;z-index:1;left:14px;bottom:18px;transform:skewX(-33.7deg);white-space:nowrap;color:var(--paper);font-size:15px;font-weight:600}
+.hero-cuts a:first-child span{left:38px}
+.hero-cuts a:focus-visible{outline:3px solid var(--acid);outline-offset:-3px}
+@media(hover:hover){.hero-cuts a:hover{flex-grow:2}.hero-cuts a:hover span{color:var(--acid)}}
+.hero-cuts a:focus-visible{flex-grow:2}
+@media(max-width:1000px){
+  body.home-page main:not(#_#_) .hero-v050{min-height:0!important}
+  .hero-cuts{flex:none;height:42vw}
+  .hero-cuts span{opacity:0}
+  .hero-cuts a::after{display:none}
+}
+@media(max-width:760px){.hero-cuts{height:64vw}}
+@media(prefers-reduced-motion:no-preference){
+  .hero-cuts a{animation:cut-in .8s var(--ease) both}
+  .hero-cuts a:nth-child(2){animation-delay:.07s}.hero-cuts a:nth-child(3){animation-delay:.14s}.hero-cuts a:nth-child(4){animation-delay:.21s}.hero-cuts a:nth-child(5){animation-delay:.28s}
+  @keyframes cut-in{from{clip-path:inset(100% 0 0)}to{clip-path:inset(0)}}
+}
+@media(prefers-reduced-motion:reduce){.hero-cuts a{transition:none}}
